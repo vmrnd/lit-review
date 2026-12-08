@@ -569,7 +569,11 @@ select {
 }
 
 .chart-wide .chart {
-  height: 310px;
+  height: 320px;
+}
+
+.chart-graph .chart {
+  height: 460px;
 }
 
 @media (max-width: 760px) {
@@ -582,6 +586,21 @@ select {
   margin-top: 8px;
   font-size: 0.78rem;
   color: var(--muted);
+}
+
+.chart-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin-top: 6px;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.chart-key-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
 }
 
 .prototype-list {

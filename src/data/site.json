@@ -284,8 +284,8 @@
     },
     {
       "slug": "04-theme-by-type",
-      "title": "Themes by programme type",
-      "caption": "Papers carry up to three themes, so counts sum to more than 29. Cognition and knowledge (19) and selection and outcomes (17) are the broadest; gender and inclusion (3) is the narrowest. Accelerator papers contribute most of the cognition, selection and design work, while incubator papers supply much of the ecosystem and resource evidence.",
+      "title": "Main theme by programme type",
+      "caption": "Each paper carries one main theme, so counts sum to 29. Accelerator papers dominate all three themes, with incubator papers present in each.",
       "svg": "/figures/04-theme-by-type.svg"
     },
     {
@@ -297,7 +297,7 @@
     {
       "slug": "06-method-family",
       "title": "Method family",
-      "caption": "Causal or quasi-experimental designs (10) and qualitative studies (8) dominate; eight papers are observational, two are reviews and one mixes methods.",
+      "caption": "Quantitative designs dominate (18, mostly causal or quasi-experimental), followed by qualitative studies (8), two reviews and one mixed-methods study.",
       "svg": "/figures/06-method-family.svg"
     },
     {

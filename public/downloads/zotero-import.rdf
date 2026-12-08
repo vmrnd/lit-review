@@ -78,6 +78,13 @@
     <dc:subject>type: incubator</dc:subject>
     <link:link rdf:resource="#item_1_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_2_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Entrepreneurship Theory and Practice - 2015 - Marlow - Incubation or Induction Gendered Identity Work in the Context of Technology Business Incubation.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_2">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Incubation or Induction? Gendered Identity Work in the Context of Technology Business Incubation</dc:title>
@@ -114,7 +121,15 @@
     <dc:subject>core topic</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_2_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_3_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Entrepreneurship Theory and Practice - 2016 - Adomdza - Choosing between a Student-Run and Professionally Managed Venture Accelerator.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_3">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Choosing between a Student-Run and Professionally Managed Venture Accelerator</dc:title>
@@ -147,6 +162,7 @@
     <dc:subject>teaching case</dc:subject>
     <dc:subject>university</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_3_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_4_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -412,6 +428,13 @@
     <dc:subject>type: incubator</dc:subject>
     <link:link rdf:resource="#item_8_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_9_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Academy of Management Journal - 2018 - Tracey - Fish out of Water Translation, Legitimation, and New Venture Creation.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_9">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Fish out of Water: Translation, Legitimation, and New Venture Creation</dc:title>
@@ -454,6 +477,7 @@
     <dc:subject>core topic</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_9_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_10_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -506,6 +530,13 @@
     <dc:subject>type: accelerator</dc:subject>
     <link:link rdf:resource="#item_10_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_11_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Journal of Business Venturing - 2018 - Shankar - Accelerating strategic fit or venture emergence Different paths adopted by corporate accelerators.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_11">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Accelerating strategic fit or venture emergence: Different paths adopted by corporate accelerators</dc:title>
@@ -543,7 +574,15 @@
     <dc:subject>accelerator</dc:subject>
     <dc:subject>corporate accelerator</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_11_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_12_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Journal of Business Venturing - 2018 - Younger - The exemplar enigma New venture image formation in an emergent organizational category.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_12">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>The exemplar enigma: New venture image formation in an emergent organizational category</dc:title>
@@ -580,6 +619,7 @@
     <dc:subject>core topic</dc:subject>
     <dc:subject>accelerator</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_12_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_13_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -632,6 +672,13 @@
     <dc:subject>type: incubator</dc:subject>
     <link:link rdf:resource="#item_13_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_14_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Research Policy - 2018 - Ng - Towards a segmentation of science parks A typology study on science parks in Europe.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_14">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Towards a segmentation of science parks: A typology study on science parks in Europe</dc:title>
@@ -681,6 +728,7 @@
     <dc:subject>incubator</dc:subject>
     <dc:subject>science park</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_14_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_15_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -733,6 +781,13 @@
     <dc:subject>type: accelerator</dc:subject>
     <link:link rdf:resource="#item_15_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_16_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Human Relations - 2019 - Katila - Becoming upbeat Learning the affecto-rhythmic order of organizational practices.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_16">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Becoming upbeat: Learning the affecto-rhythmic order of organizational practices</dc:title>
@@ -776,6 +831,7 @@
     <dc:subject>accelerator</dc:subject>
     <dc:subject>ethnography</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_16_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_17_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -840,6 +896,13 @@
     <dc:subject>type: accelerator</dc:subject>
     <link:link rdf:resource="#item_17_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_18_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Journal of Business Venturing - 2019 - Prashantham - Navigating liminality in new venture internationalization.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_18">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Navigating liminality in new venture internationalization</dc:title>
@@ -876,7 +939,15 @@
     <dc:subject>passing mention</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_18_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_19_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Journal of Business Venturing - 2019 - Amezcua - Organizational sponsorship and the economics of place How regional urbanization and localization shape incubat.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_19">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Organizational sponsorship and the economics of place: How regional urbanization and localization shape incubator outcomes</dc:title>
@@ -925,7 +996,15 @@
     <dc:subject>core topic</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_19_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_20_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Journal of Business Venturing - 2019 - Yang - What signals matter for social startups It depends The influence of gender role congruity on social impact acc.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_20">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>What signals matter for social startups? It depends: The influence of gender role congruity on social impact accelerator selection decisions</dc:title>
@@ -969,6 +1048,7 @@
     <dc:subject>accelerator</dc:subject>
     <dc:subject>social impact</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_20_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_21_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -1105,6 +1185,13 @@
     <dc:subject>type: accelerator</dc:subject>
     <link:link rdf:resource="#item_23_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_24_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Strategic Entrepreneurship Journal - 2019 - Burton - The organizational design of entrepreneurial ventures.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_24">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>The organizational design of entrepreneurial ventures</dc:title>
@@ -1152,7 +1239,15 @@
     <dc:subject>relevance D</dc:subject>
     <dc:subject>passing mention</dc:subject>
     <dc:subject>type: both</dc:subject>
+    <link:link rdf:resource="#item_24_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_25_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Strategic Management Journal - 2019 - Hasan - Prior ties and the limits of peer effects on startup team performance.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_25">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Prior ties and the limits of peer effects on startup team performance</dc:title>
@@ -1191,7 +1286,15 @@
     <dc:subject>incubator</dc:subject>
     <dc:subject>bootcamp</dc:subject>
     <dc:subject>type: both</dc:subject>
+    <link:link rdf:resource="#item_25_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_26_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Strategic Management Journal - 2019 - Chatterji - When does advice impact startup performance.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_26">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>When does advice impact startup performance?</dc:title>
@@ -1239,6 +1342,7 @@
     <dc:subject>relevance C</dc:subject>
     <dc:subject>accelerator</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_26_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_27_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -1617,6 +1721,13 @@
     <dc:subject>type: accelerator</dc:subject>
     <link:link rdf:resource="#item_34_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_35_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Strategic Entrepreneurship Journal - 2020 - Chan - Do differences among accelerators explain differences in the performance of member ventures Evidence from 117.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_35">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Do differences among accelerators explain differences in the performance of member ventures? Evidence from 117 accelerators in 22 countries</dc:title>
@@ -1659,7 +1770,15 @@
     <dc:subject>core topic</dc:subject>
     <dc:subject>accelerator</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_35_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_36_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Strategic Entrepreneurship Journal - 2020 - Stevenson - Do policy makers take grants for granted The efficacy of public sponsorship for innovative entrepreneurship.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_36">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Do policy makers take grants for granted? The efficacy of public sponsorship for innovative entrepreneurship</dc:title>
@@ -1702,6 +1821,7 @@
     <dc:subject>empirical setting</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_36_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_37_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -1746,6 +1866,13 @@
     <dc:subject>type: accelerator</dc:subject>
     <link:link rdf:resource="#item_37_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_38_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Administrative Science Quarterly - 2021 - Kim - Frame Restructuration The Making of an Alternative Business Incubator amid Detroit's Crisis.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_38">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Frame Restructuration: The Making of an Alternative Business Incubator amid Detroit's Crisis</dc:title>
@@ -1776,6 +1903,7 @@
     <dc:subject>core topic</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_38_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_39_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -1921,6 +2049,13 @@
     <dc:subject>type: accelerator</dc:subject>
     <link:link rdf:resource="#item_41_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_42_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Journal of Management Studies - 2021 - Siegel - The Impact of Quarantines, Lockdowns, and 'Reopenings' on the Commercialization of Science Micro and Macro Iss.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_42">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>The Impact of Quarantines, Lockdowns, and 'Reopenings' on the Commercialization of Science: Micro and Macro Issues</dc:title>
@@ -1958,7 +2093,15 @@
     <dc:subject>accelerator</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: both</dc:subject>
+    <link:link rdf:resource="#item_42_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_43_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Organization Studies - 2021 - Morlacchi - The Performative Power of Frictions and New Possibilities Studying power, performativity and process with Foll.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_43">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>The Performative Power of Frictions and New Possibilities: Studying power, performativity and process with Follett's pragmatism</dc:title>
@@ -1990,7 +2133,15 @@
     <dc:subject>accelerator</dc:subject>
     <dc:subject>ethnography</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_43_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_44_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Research Policy - 2021 - Johnson - A Framework and Databases for Measuring Entrepreneurial Ecosystems.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_44">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>A Framework and Databases for Measuring Entrepreneurial Ecosystems</dc:title>
@@ -2039,7 +2190,15 @@
     <dc:subject>related</dc:subject>
     <dc:subject>accelerator</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_44_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_45_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Research Policy - 2021 - Egan - A framework for assessing municipal high-growth high-technology entrepreneurship policy.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_45">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>A framework for assessing municipal high-growth high-technology entrepreneurship policy</dc:title>
@@ -2071,7 +2230,15 @@
     <dc:subject>accelerator</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: both</dc:subject>
+    <link:link rdf:resource="#item_45_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_46_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Research Policy - 2021 - Nair - Exploring docility A behavioral approach to interventions in business incubation.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_46">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Exploring docility: A behavioral approach to interventions in business incubation</dc:title>
@@ -2108,7 +2275,15 @@
     <dc:subject>core topic</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_46_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_47_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Research Policy - 2021 - Kuebart - Open creative labs as functional infrastructure for entrepreneurial ecosystems Using sequence analysis to expl.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_47">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Open creative labs as functional infrastructure for entrepreneurial ecosystems: Using sequence analysis to explore tempo-spatial trajectories of startups in Berlin</dc:title>
@@ -2139,7 +2314,15 @@
     <dc:subject>accelerator</dc:subject>
     <dc:subject>open creative lab</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_47_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_48_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Research Policy - 2021 - Chen - Technology transfer systems and modes of national research institutes evidence from the Chinese academy of sci.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_48">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Technology transfer systems and modes of national research institutes: evidence from the Chinese academy of sciences</dc:title>
@@ -2192,7 +2375,15 @@
     <dc:subject>relevance C</dc:subject>
     <dc:subject>related</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_48_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_49_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Research Policy - 2021 - Lopolito - The role of proximity in sustainability transitions A technological niche evolution analysis.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_49">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>The role of proximity in sustainability transitions: A technological niche evolution analysis</dc:title>
@@ -2233,6 +2424,7 @@
     <dc:subject>relevance D</dc:subject>
     <dc:subject>passing mention</dc:subject>
     <dc:subject>type: neither</dc:subject>
+    <link:link rdf:resource="#item_49_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_50_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -2291,6 +2483,13 @@
     <dc:subject>type: incubator</dc:subject>
     <link:link rdf:resource="#item_50_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_51_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Academy of Management Journal - 2022 - Karp - Gaining Organizational Adoption Strategically Pacing the Position of Digital Innovations.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_51">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Gaining Organizational Adoption: Strategically Pacing the Position of Digital Innovations</dc:title>
@@ -2321,7 +2520,15 @@
     <dc:subject>empirical setting</dc:subject>
     <dc:subject>accelerator</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_51_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_52_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Journal of Business Ethics - 2022 - Kreutzer - On the Discursive Construction of Social Entrepreneurship in Pitch Situations The Intertextual Reproduction of.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_52">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>On the Discursive Construction of Social Entrepreneurship in Pitch Situations: The Intertextual Reproduction of Business and Social Discourse by Presenters and Their Audience</dc:title>
@@ -2352,7 +2559,15 @@
     <dc:subject>empirical setting</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_52_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_53_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Journal of Business Ethics - 2022 - Williams - SDG Platforms as Strategic Innovation Through Partnerships.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_53">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>SDG Platforms as Strategic Innovation Through Partnerships</dc:title>
@@ -2387,7 +2602,15 @@
     <dc:subject>relevance C</dc:subject>
     <dc:subject>related</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_53_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_54_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Research Policy - 2022 - Feldman - Evaluating the tail of the distribution the economic contributions of frequently awarded government R&amp;D recipi.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_54">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Evaluating the tail of the distribution: the economic contributions of frequently awarded government R&amp;D recipients</dc:title>
@@ -2440,6 +2663,7 @@
     <dc:subject>relevance D</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_54_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_55_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -2485,6 +2709,13 @@
     <dc:subject>type: accelerator</dc:subject>
     <link:link rdf:resource="#item_55_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_56_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Accounting, Organizations and Society - 2023 - Casarin - Calculative frames, compromising metrics, and the multiple values of innovation The case of technology incubat.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_56">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Calculative frames, compromising metrics, and the multiple values of innovation: The case of technology incubation in the UK</dc:title>
@@ -2514,6 +2745,7 @@
     <dc:subject>empirical setting</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_56_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_57_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -2554,6 +2786,13 @@
     <dc:subject>type: accelerator</dc:subject>
     <link:link rdf:resource="#item_57_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_58_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Journal of Business Venturing - 2023 - Shymko - From community rootedness to individuated entrepreneuring The development of entrepreneurial motivation throug.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_58">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>From community rootedness to individuated entrepreneuring: The development of entrepreneurial motivation through a temporary community of practice</dc:title>
@@ -2589,6 +2828,7 @@
     <dc:subject>empirical setting</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_58_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_59_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -2641,6 +2881,13 @@
     <dc:subject>type: accelerator</dc:subject>
     <link:link rdf:resource="#item_59_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_60_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Organization Science - 2023 - Agarwal - Mobile Money as a Stepping Stone to Financial Inclusion How Digital Multisided Platforms Fill Institutional Vo.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_60">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Mobile Money as a Stepping Stone to Financial Inclusion: How Digital Multisided Platforms Fill Institutional Voids</dc:title>
@@ -2676,6 +2923,7 @@
     <dc:subject>relevance D</dc:subject>
     <dc:subject>passing mention</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_60_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_61_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -2779,6 +3027,13 @@
     <dc:subject>type: accelerator</dc:subject>
     <link:link rdf:resource="#item_62_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_63_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Academy of Management Journal - 2024 - Neuberger - Intermediated Legitimation How Founders Build New Venture Legitimacy among Make-or-Break Audiences.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_63">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Intermediated Legitimation: How Founders Build New Venture Legitimacy among Make-or-Break Audiences</dc:title>
@@ -2833,7 +3088,15 @@
     <dc:subject>accelerator</dc:subject>
     <dc:subject>ethnography</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_63_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_64_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Journal of Business Venturing - 2024 - Taggar - Peer effects on passion levels, passion trajectories, and outcomes for individuals and teams.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_64">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Peer effects on passion levels, passion trajectories, and outcomes for individuals and teams</dc:title>
@@ -2876,7 +3139,15 @@
     <dc:subject>empirical setting</dc:subject>
     <dc:subject>accelerator</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_64_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_65_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Organization Science - 2024 - Amin - In Search of a Soft Landing How Premigration Work Attainments Influence Identity Transformation Processes of R.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_65">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>In Search of a Soft Landing: How Premigration Work Attainments Influence Identity Transformation Processes of Refugee Entrepreneurs</dc:title>
@@ -2919,7 +3190,15 @@
     <dc:subject>empirical setting</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_65_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_66_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Organization Science - 2024 - Gray - Talking Past Each Other Construal Level, Utilitarian Motives, and Entrepreneurial Team Formation.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_66">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Talking Past Each Other: Construal Level, Utilitarian Motives, and Entrepreneurial Team Formation</dc:title>
@@ -2962,6 +3241,7 @@
     <dc:subject>empirical setting</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_66_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_67_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -3021,6 +3301,13 @@
     <dc:subject>type: incubator</dc:subject>
     <link:link rdf:resource="#item_67_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_68_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Research Policy - 2024 - Clayton - Mentored without incubation Start-up survival, funding, and the role of entrepreneurial support organization s.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_68">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Mentored without incubation: Start-up survival, funding, and the role of entrepreneurial support organization services</dc:title>
@@ -3050,7 +3337,15 @@
     <dc:subject>core topic</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_68_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_69_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Strategic Entrepreneurship Journal - 2024 - Dumont - Fulfilling the process promise in new venture creation research The ethnographyaccelerator approach.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_69">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Fulfilling the process promise in new venture creation research: The ethnography/accelerator approach</dc:title>
@@ -3081,7 +3376,15 @@
     <dc:subject>core topic</dc:subject>
     <dc:subject>accelerator</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_69_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_70_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Strategic Entrepreneurship Journal - 2024 - Murillo-Rojas - Hatching and Fledging A Meta-Analysis of the Performance Effects of Business Incubators.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_70">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Hatching and Fledging? A Meta-Analysis of the Performance Effects of Business Incubators</dc:title>
@@ -3121,6 +3424,7 @@
     <dc:subject>core topic</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_70_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_71_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -3364,6 +3668,13 @@
     <dc:subject>type: accelerator</dc:subject>
     <link:link rdf:resource="#item_75_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_76_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Entrepreneurship Theory and Practice - 2025 - Ofem - The Interdependence Between Donors and Investors Liability of Hybridity, Entrepreneurial Ecosystem Affordances.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_76">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>The Interdependence Between Donors and Investors: Liability of Hybridity, Entrepreneurial Ecosystem Affordances, and Venture Financing</dc:title>
@@ -3406,7 +3717,15 @@
     <dc:subject>related</dc:subject>
     <dc:subject>accelerator</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_76_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_77_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Human Relations - 2025 - Dey - Collaborative spaces as places-of-entrepreneuring A phenomenological investigation of entrepreneurs' place-mak.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_77">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Collaborative spaces as places-of-entrepreneuring: A phenomenological investigation of entrepreneurs' place-making experiences and practices</dc:title>
@@ -3449,6 +3768,7 @@
     <dc:subject>passing mention</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_77_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_78_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -3534,6 +3854,13 @@
     <dc:subject>type: incubator</dc:subject>
     <link:link rdf:resource="#item_79_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_80_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Management Science - 2025 - Mayya - Startup Accelerators, Information Asymmetry, and Corporate Venture Capital Investments.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_80">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Startup Accelerators, Information Asymmetry, and Corporate Venture Capital Investments</dc:title>
@@ -3570,7 +3897,15 @@
     <dc:subject>core topic</dc:subject>
     <dc:subject>accelerator</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_80_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_81_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Organization Science - 2025 - Santamaria - On Resource Complementarity Among Startups, Accelerators, and Financial Investors A Large-Scale Analysis of So.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_81">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>On Resource Complementarity Among Startups, Accelerators, and Financial Investors: A Large-Scale Analysis of Sorting and Value Creation</dc:title>
@@ -3607,6 +3942,7 @@
     <dc:subject>core topic</dc:subject>
     <dc:subject>accelerator</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_81_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_82_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -3653,6 +3989,13 @@
     <dc:subject>type: accelerator</dc:subject>
     <link:link rdf:resource="#item_82_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_83_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Organization Science - 2025 - Kanze - When Do Gender-Diverse Teams Engage More Investors Evidence of Threshold Alignment Benefits at Techstars.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_83">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>When Do Gender-Diverse Teams Engage More Investors? Evidence of Threshold Alignment Benefits at Techstars</dc:title>
@@ -3689,6 +4032,7 @@
     <dc:subject>empirical setting</dc:subject>
     <dc:subject>accelerator</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_83_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_84_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -3748,6 +4092,13 @@
     <dc:subject>type: incubator</dc:subject>
     <link:link rdf:resource="#item_84_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_85_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Research Policy - 2025 - Döme - Variations in innovation strategies for sustainable development Sustainable innovation policy instrument mixes.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_85">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Variations in innovation strategies for sustainable development: Sustainable innovation policy instrument mixes of ten small OECD countries across five sectors</dc:title>
@@ -3790,6 +4141,7 @@
     <dc:subject>related</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_85_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_86_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -3880,6 +4232,13 @@
     <dc:subject>type: accelerator</dc:subject>
     <link:link rdf:resource="#item_87_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_88_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Entrepreneurship Theory and Practice - 2026 - Fuentes - The Paradox of Inclusion Modeling Systemic Dynamics of the Gender Finance Gap in Entrepreneurial Ecosystems.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_88">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>The Paradox of Inclusion: Modeling Systemic Dynamics of the Gender Finance Gap in Entrepreneurial Ecosystems</dc:title>
@@ -3919,7 +4278,15 @@
     <dc:subject>related</dc:subject>
     <dc:subject>accelerator</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_88_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_89_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Journal of Management - 2026 - Kiss - Entrepreneurial Subjective Ambivalence and Venture Idea Revision.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_89">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Entrepreneurial Subjective Ambivalence and Venture Idea Revision</dc:title>
@@ -3964,7 +4331,15 @@
     <dc:subject>relevance B</dc:subject>
     <dc:subject>empirical setting</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_89_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_90_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Manufacturing &amp; Service Operations Management - 2026 - Kettunen - Experience and Pivoting in Entrepreneurial Product Development.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_90">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Experience and Pivoting in Entrepreneurial Product Development</dc:title>
@@ -3998,6 +4373,7 @@
     <dc:subject>accelerator</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: both</dc:subject>
+    <link:link rdf:resource="#item_90_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_91_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -4041,6 +4417,13 @@
     <dc:subject>type: accelerator</dc:subject>
     <link:link rdf:resource="#item_91_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_92_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Research Policy - 2026 - Battaglia - Entrepreneurs-as-Scientists and entrepreneurial team formation strategies A randomized control trial experimen.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_92">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Entrepreneurs-as-Scientists and entrepreneurial team formation strategies: A randomized control trial experiment</dc:title>
@@ -4094,7 +4477,15 @@
     <dc:subject>relevance B</dc:subject>
     <dc:subject>empirical setting</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_92_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_93_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Strategic Entrepreneurship Journal - 2026 - Åstebro - Decomposing venture evaluation Learning about belief formation.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_93">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Decomposing venture evaluation: Learning about belief formation</dc:title>
@@ -4134,7 +4525,15 @@
     <dc:subject>empirical setting</dc:subject>
     <dc:subject>incubator</dc:subject>
     <dc:subject>type: both</dc:subject>
+    <link:link rdf:resource="#item_93_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_94_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Strategic Entrepreneurship Journal - 2026 - Altmeier - It's a match! Similarity in personality traits in the business angel-founder dyad and follow-on funding.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_94">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>It's a match! Similarity in personality traits in the business angel-founder dyad and follow-on funding</dc:title>
@@ -4170,6 +4569,7 @@
     <dc:subject>relevance D</dc:subject>
     <dc:subject>passing mention</dc:subject>
     <dc:subject>type: incubator</dc:subject>
+    <link:link rdf:resource="#item_94_att"/>
   </bib:Article>
   <z:Attachment rdf:about="#item_95_att">
     <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
@@ -4216,6 +4616,13 @@
     <dc:subject>type: accelerator</dc:subject>
     <link:link rdf:resource="#item_95_att"/>
   </bib:Article>
+  <z:Attachment rdf:about="#item_96_att">
+    <rdf:type rdf:resource="http://www.zotero.org/namespaces/export#Attachment"/>
+    <z:itemType>attachment</z:itemType>
+    <dc:title>Full Text PDF</dc:title>
+    <link:type>application/pdf</link:type>
+    <z:path>/Users/vmrnd/dev/lit-review/source/Strategic Management Journal - 2026 - Dutt - Overcoming barriers The mixed results of social innovation accelerator programs for women entrepreneurs.pdf</z:path>
+  </z:Attachment>
   <bib:Article rdf:about="#item_96">
     <z:itemType>journalArticle</z:itemType>
     <dc:title>Overcoming barriers? The mixed results of social innovation accelerator programs for women entrepreneurs</dc:title>
@@ -4252,5 +4659,6 @@
     <dc:subject>core topic</dc:subject>
     <dc:subject>accelerator</dc:subject>
     <dc:subject>type: accelerator</dc:subject>
+    <link:link rdf:resource="#item_96_att"/>
   </bib:Article>
 </rdf:RDF>

@@ -2,7 +2,7 @@
   "generated": "2026-12-08",
   "stats": {
     "total": 96,
-    "withPdf": 45,
+    "withPdf": 96,
     "openAccess": 59,
     "byType": {
       "accelerator": 48,
@@ -333,7 +333,7 @@
       "countries": 1,
       "institutions": 2,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "SSGPNXE3",
       "zoteroPdfKey": null,
       "openalexId": "W7167733455"
@@ -361,7 +361,7 @@
       "countries": 1,
       "institutions": 2,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "HQAUTU9V",
       "zoteroPdfKey": null,
       "openalexId": "W7153180687"
@@ -392,7 +392,7 @@
       "countries": 1,
       "institutions": 1,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "TCHGNW4P",
       "zoteroPdfKey": null,
       "openalexId": "W7133482436"
@@ -448,7 +448,7 @@
       "countries": 1,
       "institutions": 2,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "855MVTA5",
       "zoteroPdfKey": null,
       "openalexId": "W7204240447"
@@ -477,7 +477,7 @@
       "countries": 3,
       "institutions": 3,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "9P2RXILK",
       "zoteroPdfKey": null,
       "openalexId": "W7171073025"
@@ -505,7 +505,7 @@
       "countries": 2,
       "institutions": 2,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "8KJCYURD",
       "zoteroPdfKey": null,
       "openalexId": "W7126117069"
@@ -534,7 +534,7 @@
       "countries": 1,
       "institutions": 1,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "NB6T6JUQ",
       "zoteroPdfKey": null,
       "openalexId": "W7204249847"
@@ -591,7 +591,7 @@
       "countries": 1,
       "institutions": 3,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "RKJDW48L",
       "zoteroPdfKey": null,
       "openalexId": "W4411666817"
@@ -619,7 +619,7 @@
       "countries": 1,
       "institutions": 2,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "6295CNHG",
       "zoteroPdfKey": null,
       "openalexId": "W4413397446"
@@ -875,7 +875,7 @@
       "countries": 2,
       "institutions": 4,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "UUS7MJNI",
       "zoteroPdfKey": null,
       "openalexId": "W4406795580"
@@ -903,7 +903,7 @@
       "countries": 1,
       "institutions": 2,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "FTQ6EB7I",
       "zoteroPdfKey": null,
       "openalexId": "W4408102572"
@@ -931,7 +931,7 @@
       "countries": 2,
       "institutions": 2,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "367ZMD9V",
       "zoteroPdfKey": null,
       "openalexId": "W4407199819"
@@ -960,7 +960,7 @@
       "countries": 2,
       "institutions": 2,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "6UJUDRGP",
       "zoteroPdfKey": null,
       "openalexId": "W4409310036"
@@ -1047,7 +1047,7 @@
       "countries": 1,
       "institutions": 1,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "J8LHFBCC",
       "zoteroPdfKey": null,
       "openalexId": "W4390563450"
@@ -1078,7 +1078,7 @@
       "countries": 2,
       "institutions": 4,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "R559D34E",
       "zoteroPdfKey": null,
       "openalexId": "W4404961414"
@@ -1134,7 +1134,7 @@
       "countries": 4,
       "institutions": 5,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "5KWAJY6C",
       "zoteroPdfKey": null,
       "openalexId": "W4400439917"
@@ -1163,7 +1163,7 @@
       "countries": 1,
       "institutions": 1,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "VU4ZGRNK",
       "zoteroPdfKey": null,
       "openalexId": "W4398168833"
@@ -1190,7 +1190,7 @@
       "countries": 1,
       "institutions": 1,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "X9GSV98C",
       "zoteroPdfKey": null,
       "openalexId": "W4392119665"
@@ -1219,7 +1219,7 @@
       "countries": 2,
       "institutions": 2,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "EJDK4CEW",
       "zoteroPdfKey": null,
       "openalexId": "W4396631449"
@@ -1248,7 +1248,7 @@
       "countries": 1,
       "institutions": 3,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "S9HX4MK5",
       "zoteroPdfKey": null,
       "openalexId": "W4391653844"
@@ -1304,7 +1304,7 @@
       "countries": 1,
       "institutions": 1,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "JRGR3A3Y",
       "zoteroPdfKey": null,
       "openalexId": "W4389388390"
@@ -1445,7 +1445,7 @@
       "countries": 1,
       "institutions": 1,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "VUYEVIIL",
       "zoteroPdfKey": null,
       "openalexId": "W4383102896"
@@ -1473,7 +1473,7 @@
       "countries": 2,
       "institutions": 2,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "6CNAMWXP",
       "zoteroPdfKey": null,
       "openalexId": "W4361003989"
@@ -1501,7 +1501,7 @@
       "countries": 2,
       "institutions": 2,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "4FUTR8D6",
       "zoteroPdfKey": null,
       "openalexId": "W4289550425"
@@ -1556,7 +1556,7 @@
       "countries": 1,
       "institutions": 1,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "2T4EDK96",
       "zoteroPdfKey": null,
       "openalexId": "W4281783243"
@@ -1587,7 +1587,7 @@
       "countries": 1,
       "institutions": 2,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "6ZW2N8ZK",
       "zoteroPdfKey": null,
       "openalexId": "W4280619863"
@@ -1614,7 +1614,7 @@
       "countries": 1,
       "institutions": 1,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "74WU57Q6",
       "zoteroPdfKey": null,
       "openalexId": "W4282824036"
@@ -1641,7 +1641,7 @@
       "countries": 1,
       "institutions": 2,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "ENWHVARW",
       "zoteroPdfKey": null,
       "openalexId": "W4200560400"
@@ -1670,7 +1670,7 @@
       "countries": 1,
       "institutions": 2,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "Y2B4XX7M",
       "zoteroPdfKey": null,
       "openalexId": "W4200093058"
@@ -1755,7 +1755,7 @@
       "countries": 4,
       "institutions": 4,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "DFFV837A",
       "zoteroPdfKey": null,
       "openalexId": "W3130590547"
@@ -1782,7 +1782,7 @@
       "countries": 0,
       "institutions": 0,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "V6NSUAMM",
       "zoteroPdfKey": null,
       "openalexId": "W3167171358"
@@ -1812,7 +1812,7 @@
       "countries": 1,
       "institutions": 4,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "HPG4FPBH",
       "zoteroPdfKey": null,
       "openalexId": "W3217449226"
@@ -1871,7 +1871,7 @@
       "countries": 2,
       "institutions": 5,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "FD9N277P",
       "zoteroPdfKey": null,
       "openalexId": "W4206492188"
@@ -1898,7 +1898,7 @@
       "countries": 1,
       "institutions": 1,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "PLKL9FA9",
       "zoteroPdfKey": null,
       "openalexId": "W3176518677"
@@ -1926,7 +1926,7 @@
       "countries": 1,
       "institutions": 1,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "FKFL3HP2",
       "zoteroPdfKey": null,
       "openalexId": "W3161263610"
@@ -1953,7 +1953,7 @@
       "countries": 1,
       "institutions": 1,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "W2UK8RAM",
       "zoteroPdfKey": null,
       "openalexId": "W3120215564"
@@ -2071,7 +2071,7 @@
       "countries": 1,
       "institutions": 3,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "PG9PVAVG",
       "zoteroPdfKey": null,
       "openalexId": "W3013709793"
@@ -2212,7 +2212,7 @@
       "countries": 1,
       "institutions": 4,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "Q6HVA3V7",
       "zoteroPdfKey": null,
       "openalexId": "W3095049595"
@@ -2326,7 +2326,7 @@
       "countries": 1,
       "institutions": 4,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "PBLNP8MU",
       "zoteroPdfKey": null,
       "openalexId": "W2613229639"
@@ -2356,7 +2356,7 @@
       "countries": 3,
       "institutions": 6,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "7L28T7A9",
       "zoteroPdfKey": null,
       "openalexId": "W2974576538"
@@ -2444,7 +2444,7 @@
       "countries": 2,
       "institutions": 4,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "A4YBZT84",
       "zoteroPdfKey": null,
       "openalexId": "W2966032759"
@@ -2473,7 +2473,7 @@
       "countries": 1,
       "institutions": 2,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "JXA5YUTI",
       "zoteroPdfKey": null,
       "openalexId": "W2980723829"
@@ -2528,7 +2528,7 @@
       "countries": 2,
       "institutions": 2,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "2R7F8N4P",
       "zoteroPdfKey": null,
       "openalexId": "W2910162792"
@@ -2556,7 +2556,7 @@
       "countries": 1,
       "institutions": 2,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "SFJDSRBK",
       "zoteroPdfKey": null,
       "openalexId": "W2937308623"
@@ -2585,7 +2585,7 @@
       "countries": 1,
       "institutions": 4,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "WGL8XULZ",
       "zoteroPdfKey": null,
       "openalexId": "W2935707012"
@@ -2702,7 +2702,7 @@
       "countries": 2,
       "institutions": 3,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "QT8YUQWN",
       "zoteroPdfKey": null,
       "openalexId": "W2783761589"
@@ -2730,7 +2730,7 @@
       "countries": 3,
       "institutions": 3,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "H3UFUIFN",
       "zoteroPdfKey": null,
       "openalexId": "W2811096512"
@@ -2758,7 +2758,7 @@
       "countries": 1,
       "institutions": 2,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "FHYIPGWB",
       "zoteroPdfKey": null,
       "openalexId": "W2893813986"
@@ -2817,7 +2817,7 @@
       "countries": 1,
       "institutions": 1,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "KQQD5JP3",
       "zoteroPdfKey": null,
       "openalexId": "W2900887934"
@@ -2990,7 +2990,7 @@
       "countries": 1,
       "institutions": 1,
       "openAccess": false,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "6ABSWLCS",
       "zoteroPdfKey": null,
       "openalexId": "W2042737911"
@@ -3050,7 +3050,7 @@
       "countries": 2,
       "institutions": 3,
       "openAccess": true,
-      "hasPdf": false,
+      "hasPdf": true,
       "zoteroKey": "CQT4UGTU",
       "zoteroPdfKey": null,
       "openalexId": "W2021782229"

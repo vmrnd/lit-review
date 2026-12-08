@@ -33,6 +33,20 @@ export interface Figure {
   svg: string;
 }
 
+export interface Extraction {
+  doi: string;
+  citation_key: string;
+  title: string;
+  year: number;
+  journal: string;
+  type: PaperType;
+  theme: string;
+  sub_themes: string[];
+  method_family: string;
+  method_subfamily: string | null;
+  sample_unit: string;
+}
+
 export interface YearCount {
   year: number;
   accelerator: number;
@@ -65,4 +79,5 @@ export interface SiteData {
   stats: Stats;
   figures: Figure[];
   references: Paper[];
+  extractions: Extraction[];
 }

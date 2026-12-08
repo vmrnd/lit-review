@@ -58,4 +58,23 @@ describe("site data", () => {
     const withPdf = site.references.filter((paper) => paper.hasPdf).length;
     expect(site.stats.withPdf).toBe(withPdf);
   });
+
+  it("includes the extracted-paper summaries", () => {
+    expect(site.extractions.length).toBeGreaterThanOrEqual(5);
+    const keys = new Set(site.extractions.map((paper) => paper.citation_key));
+    for (const key of [
+      "krishnan2020interaction",
+      "murillorojas2024hatching",
+      "fuentes2026paradox",
+      "kolympiris2017effects",
+      "woolley2021influence",
+    ]) {
+      expect(keys.has(key)).toBe(true);
+    }
+    for (const paper of site.extractions) {
+      expect(paper.theme.length).toBeGreaterThan(0);
+      expect(paper.method_family.length).toBeGreaterThan(0);
+      expect(paper.sample_unit.length).toBeGreaterThan(0);
+    }
+  });
 });

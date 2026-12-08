@@ -1,5 +1,6 @@
 import "./style.css";
 import siteJson from "./data/site.json";
+import { interactiveSectionMarkup, mountInteractiveCharts } from "./interactive.ts";
 import type { Figure, Paper, PaperType, SiteData } from "./types.ts";
 
 // Vite types JSON strings as `string`; the cast restores the union types above.
@@ -100,6 +101,7 @@ app.innerHTML = `
   <nav class="sitenav" aria-label="Sections">
     <div class="sitenav-inner">
       <a href="#overview">Overview</a>
+      <a href="#interactive">Interactive</a>
       <a href="#extractions">Themes</a>
       <a href="#papers">Papers</a>
       <a href="#downloads">Downloads</a>
@@ -124,13 +126,15 @@ app.innerHTML = `
       </div>
     </section>
 
+    ${interactiveSectionMarkup(site.extractions)}
+
     <section id="extractions" class="section">
       <div class="section-head">
-        <p class="eyebrow">02 — Extracted set</p>
+        <p class="eyebrow">03 — Extracted set</p>
         <h2>What the extracted papers study</h2>
         <p class="section-intro">
-          Themes, methods, samples and programme type for the 29 papers that have full-text markdowns
-          and structured extraction JSONs. Themes are multi-label, so counts sum to more than 29.
+          Themes, methods, samples and programme type for the 34 papers that have structured
+          extraction JSONs. Each paper carries one main theme.
         </p>
       </div>
       <div class="figures">
@@ -140,7 +144,7 @@ app.innerHTML = `
 
     <section id="papers" class="section">
       <div class="section-head">
-        <p class="eyebrow">03 — Corpus</p>
+        <p class="eyebrow">04 — Corpus</p>
         <h2>Every paper in the set</h2>
         <p class="section-intro">
           Search by title, author or journal, filter by programme type, and open a row for the
@@ -215,7 +219,7 @@ app.innerHTML = `
 
     <section id="downloads" class="section">
       <div class="section-head">
-        <p class="eyebrow">04 — Downloads</p>
+        <p class="eyebrow">05 — Downloads</p>
         <h2>Take the data with you</h2>
         <p class="section-intro">
           The bibliography is the source of truth; everything else is generated from it.
@@ -539,3 +543,4 @@ function openFromHash(): void {
 
 renderTable();
 openFromHash();
+mountInteractiveCharts(site.extractions);

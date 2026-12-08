@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "stats": {
     "total": 96,
     "withPdf": 96,
@@ -285,25 +285,25 @@
     {
       "slug": "04-theme-by-type",
       "title": "Main theme by programme type",
-      "caption": "Each paper carries one main theme, so counts sum to 29. Accelerator papers dominate all three themes, with incubator papers present in each.",
+      "caption": "Each paper carries one main theme, so counts sum to 34. Accelerator papers are the largest group in all three themes, with incubator papers present in each.",
       "svg": "/figures/04-theme-by-type.svg"
     },
     {
       "slug": "05-programme-type",
       "title": "Programme type",
-      "caption": "19 of the 29 extracted papers study accelerators, eight incubators and two both; none is classified as neither. The extracted set is therefore noticeably accelerator-heavy.",
+      "caption": "21 of the 34 extracted papers study accelerators, ten incubators and three both; none is classified as neither. The extracted set is therefore noticeably accelerator-heavy.",
       "svg": "/figures/05-programme-type.svg"
     },
     {
       "slug": "06-method-family",
       "title": "Method family",
-      "caption": "Quantitative designs dominate (18, mostly causal or quasi-experimental), followed by qualitative studies (8), two reviews and one mixed-methods study.",
+      "caption": "Quantitative designs dominate (21), followed by qualitative studies (8), three reviews and two mixed-methods studies.",
       "svg": "/figures/06-method-family.svg"
     },
     {
       "slug": "07-sample-unit",
       "title": "Unit of analysis",
-      "caption": "Ventures are the unit in 13 of 29 papers; five focus on founders or teams, five on programmes, three on ecosystems or regions, two on the literature and one on investors.",
+      "caption": "Ventures are the unit in 15 of 34 papers; six focus on founders or teams, six on programmes, four on ecosystems or regions, two on the literature and one on investors.",
       "svg": "/figures/07-sample-unit.svg"
     }
   ],
@@ -3054,6 +3054,563 @@
       "zoteroKey": "CQT4UGTU",
       "zoteroPdfKey": null,
       "openalexId": "W2021782229"
+    }
+  ],
+  "extractions": [
+    {
+      "doi": "10.1111/joms.70028",
+      "citation_key": "abumuamar2025breaking",
+      "title": "Breaking Barriers: Scaffolding Social-Symbolic Work for Women's Economic Empowerment",
+      "year": 2025,
+      "journal": "Journal of Management Studies",
+      "type": "incubator",
+      "theme": "Ecosystem and network",
+      "sub_themes": [
+        "Gender and inclusion",
+        "Legitimacy",
+        "Identity"
+      ],
+      "method_family": "Qualitative",
+      "method_subfamily": null,
+      "sample_unit": "Programs"
+    },
+    {
+      "doi": "10.1287/orsc.2020.1367",
+      "citation_key": "assenova2020early",
+      "title": "Early-Stage Venture Incubation and Mentoring Promote Learning, Scaling, and Profitability Among Disadvantaged Entrepreneurs",
+      "year": 2020,
+      "journal": "Organization Science",
+      "type": "incubator",
+      "theme": "Cognition and knowledge",
+      "sub_themes": [
+        "Gender and inclusion",
+        "Resource providers",
+        "Program design"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": null,
+      "sample_unit": "Ventures"
+    },
+    {
+      "doi": "10.1287/orsc.2020.1390",
+      "citation_key": "assenova2020institutional",
+      "title": "Institutional Change and Early-Stage Start-Up Selection: Evidence from Applicants to Venture Accelerators",
+      "year": 2020,
+      "journal": "Organization Science",
+      "type": "accelerator",
+      "theme": "Ecosystem and network",
+      "sub_themes": [
+        "Selection",
+        "Cognition and knowledge"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": null,
+      "sample_unit": "Ventures"
+    },
+    {
+      "doi": "10.1002/smj.3581",
+      "citation_key": "assenova2024poised",
+      "title": "Poised for growth: Exploring the relationship between accelerator program design and startup performance",
+      "year": 2024,
+      "journal": "Strategic Management Journal",
+      "type": "accelerator",
+      "theme": "Cognition and knowledge",
+      "sub_themes": [
+        "Program design",
+        "Cohort",
+        "Selection"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": null,
+      "sample_unit": "Ventures"
+    },
+    {
+      "doi": "10.1016/j.respol.2022.104669",
+      "citation_key": "avnimelech2022accelerators",
+      "title": "How and why accelerators enhance female entrepreneurship",
+      "year": 2022,
+      "journal": "Research Policy",
+      "type": "accelerator",
+      "theme": "Resource providers",
+      "sub_themes": [
+        "Gender and inclusion",
+        "Program design",
+        "Ecosystem and network"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": null,
+      "sample_unit": "Founders / teams"
+    },
+    {
+      "doi": "10.1002/smj.3665",
+      "citation_key": "avnimelech2024accelerators",
+      "title": "Are accelerators akin to breweries or wineries? A Bayesian variance decomposition of accelerator and cohort effects",
+      "year": 2024,
+      "journal": "Strategic Management Journal",
+      "type": "accelerator",
+      "theme": "Cognition and knowledge",
+      "sub_themes": [
+        "Cohort",
+        "Program design",
+        "Selection"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": null,
+      "sample_unit": "Ventures"
+    },
+    {
+      "doi": "10.1002/smj.3664",
+      "citation_key": "bao2024makerspaces",
+      "title": "Do makerspaces affect entrepreneurship? If so, who, how, and when?",
+      "year": 2024,
+      "journal": "Strategic Management Journal",
+      "type": "both",
+      "theme": "Resource providers",
+      "sub_themes": [
+        "Cognition and knowledge",
+        "Ecosystem and network",
+        "Selection"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": null,
+      "sample_unit": "Ecosystem / region"
+    },
+    {
+      "doi": "10.1016/j.jbusvent.2023.106299",
+      "citation_key": "becker2023network",
+      "title": "Network to passion or passion to network? Disentangling entrepreneurial passion selection and contagion effects among peers and teams in a startup accelerator",
+      "year": 2023,
+      "journal": "Journal of Business Venturing",
+      "type": "accelerator",
+      "theme": "Ecosystem and network",
+      "sub_themes": [
+        "Emotion",
+        "Cohort"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": null,
+      "sample_unit": "Founders / teams"
+    },
+    {
+      "doi": "10.1177/10422587211028736",
+      "citation_key": "bergman2021helping",
+      "title": "Helping Entrepreneurs Help Themselves: A Review and Relational Research Agenda on Entrepreneurial Support Organizations",
+      "year": 2021,
+      "journal": "Entrepreneurship Theory and Practice",
+      "type": "both",
+      "theme": "Resource providers",
+      "sub_themes": [
+        "Ecosystem and network",
+        "Cognition and knowledge"
+      ],
+      "method_family": "Review",
+      "method_subfamily": null,
+      "sample_unit": "Literature"
+    },
+    {
+      "doi": "10.1002/sej.1541",
+      "citation_key": "bousfiha2025micro",
+      "title": "Micro-transitions and work identity: The case of academic entrepreneurs",
+      "year": 2025,
+      "journal": "Strategic Entrepreneurship Journal",
+      "type": "incubator",
+      "theme": "Cognition and knowledge",
+      "sub_themes": [
+        "Identity",
+        "Legitimacy"
+      ],
+      "method_family": "Qualitative",
+      "method_subfamily": null,
+      "sample_unit": "Founders / teams"
+    },
+    {
+      "doi": "10.1257/aer.p20171010",
+      "citation_key": "bryan2017entrepreneurs",
+      "title": "Which Entrepreneurs are Coachable and Why?",
+      "year": 2017,
+      "journal": "American Economic Review (Papers & Proceedings)",
+      "type": "incubator",
+      "theme": "Cognition and knowledge",
+      "sub_themes": [
+        "Selection"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": null,
+      "sample_unit": "Ventures"
+    },
+    {
+      "doi": "10.1177/1042258720915798",
+      "citation_key": "busch2020planned",
+      "title": "Planned Luck: How Incubators Can Facilitate Serendipity for Nascent Entrepreneurs Through Fostering Network Embeddedness",
+      "year": 2020,
+      "journal": "Entrepreneurship Theory and Practice",
+      "type": "incubator",
+      "theme": "Ecosystem and network",
+      "sub_themes": [
+        "Cognition and knowledge",
+        "Program design"
+      ],
+      "method_family": "Qualitative",
+      "method_subfamily": null,
+      "sample_unit": "Programs"
+    },
+    {
+      "doi": "10.1002/smj.70032",
+      "citation_key": "chang2025founders",
+      "title": "Founders' pre-entry knowledge and the heterogeneous returns to accelerator participation",
+      "year": 2025,
+      "journal": "Strategic Management Journal",
+      "type": "accelerator",
+      "theme": "Cognition and knowledge",
+      "sub_themes": [
+        "Selection",
+        "Program design"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": null,
+      "sample_unit": "Ventures"
+    },
+    {
+      "doi": "10.5465/amj.2022.1126",
+      "citation_key": "cholakova2025bearing",
+      "title": "Bearing, Belittling, or Befriending Doubt: Understanding Doubt's Generative versus Corrosive Effect on Entrepreneurs' Early-Stage Idea Validation",
+      "year": 2025,
+      "journal": "Academy of Management Journal",
+      "type": "incubator",
+      "theme": "Cognition and knowledge",
+      "sub_themes": [
+        "Emotion",
+        "Identity",
+        "Legitimacy"
+      ],
+      "method_family": "Qualitative",
+      "method_subfamily": null,
+      "sample_unit": "Founders / teams"
+    },
+    {
+      "doi": "10.1177/0001839218782131",
+      "citation_key": "cohen2018role",
+      "title": "The Role of Accelerator Designs in Mitigating Bounded Rationality in New Ventures",
+      "year": 2018,
+      "journal": "Administrative Science Quarterly",
+      "type": "accelerator",
+      "theme": "Cognition and knowledge",
+      "sub_themes": [
+        "Program design"
+      ],
+      "method_family": "Qualitative",
+      "method_subfamily": null,
+      "sample_unit": "Programs"
+    },
+    {
+      "doi": "10.1016/j.respol.2019.04.003",
+      "citation_key": "cohen2019design",
+      "title": "The design of startup accelerators",
+      "year": 2019,
+      "journal": "Research Policy",
+      "type": "accelerator",
+      "theme": "Resource providers",
+      "sub_themes": [
+        "Program design",
+        "Cohort",
+        "Selection",
+        "Ecosystem and network"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": null,
+      "sample_unit": "Programs"
+    },
+    {
+      "doi": "10.1177/0149206317690584",
+      "citation_key": "drover2017review",
+      "title": "A Review and Road Map of Entrepreneurial Equity Financing Research: Venture Capital, Corporate Venture Capital, Angel Investment, Crowdfunding, and Accelerators",
+      "year": 2017,
+      "journal": "Journal of Management",
+      "type": "accelerator",
+      "theme": "Resource providers",
+      "sub_themes": [
+        "Selection",
+        "Ecosystem and network"
+      ],
+      "method_family": "Review",
+      "method_subfamily": null,
+      "sample_unit": "Literature"
+    },
+    {
+      "doi": "10.5465/amj.2019.0128",
+      "citation_key": "dushnitsky2020here",
+      "title": "Here Comes the Sun: The Impact of Incidental Contextual Factors on Entrepreneurial Resource Acquisition",
+      "year": 2020,
+      "journal": "Academy of Management Journal",
+      "type": "accelerator",
+      "theme": "Cognition and knowledge",
+      "sub_themes": [
+        "Emotion",
+        "Selection"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": null,
+      "sample_unit": "Investors"
+    },
+    {
+      "doi": "10.5465/amj.2012.0463",
+      "citation_key": "dutt2015open",
+      "title": "How Open System Intermediaries Address Institutional Failures: The Case of Business Incubators in Emerging-Market Countries",
+      "year": 2015,
+      "journal": "Academy of Management Journal",
+      "type": "incubator",
+      "theme": "Ecosystem and network",
+      "sub_themes": [
+        "Resource providers",
+        "Program design"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": null,
+      "sample_unit": "Programs"
+    },
+    {
+      "doi": "10.1177/00018392231204839",
+      "citation_key": "fehder2023coming",
+      "title": "Coming from a Good Pond: The Influence of a New Venture's Founding Ecosystem on Accelerator Performance",
+      "year": 2023,
+      "journal": "Administrative Science Quarterly",
+      "type": "accelerator",
+      "theme": "Ecosystem and network",
+      "sub_themes": [
+        "Selection"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": null,
+      "sample_unit": "Ventures"
+    },
+    {
+      "doi": "10.1287/orsc.2022.17147",
+      "citation_key": "fraser2026growth",
+      "title": "Growth Paths in Early Machine Learning Ventures: Technical Configuration and Competitive Advantage Over Time",
+      "year": 2026,
+      "journal": "Organization Science",
+      "type": "accelerator",
+      "theme": "Cognition and knowledge",
+      "sub_themes": [],
+      "method_family": "Qualitative",
+      "method_subfamily": null,
+      "sample_unit": "Ventures"
+    },
+    {
+      "doi": "10.1177/10422587261462834",
+      "citation_key": "fuentes2026paradox",
+      "title": "The Paradox of Inclusion: Modeling Systemic Dynamics of the Gender Finance Gap in Entrepreneurial Ecosystems",
+      "year": 2026,
+      "journal": "Entrepreneurship Theory and Practice",
+      "type": "accelerator",
+      "theme": "Ecosystem and network",
+      "sub_themes": [
+        "Gender and inclusion",
+        "Selection",
+        "Legitimacy",
+        "Program design"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": "Simulation / formal model",
+      "sample_unit": "Ecosystem / region"
+    },
+    {
+      "doi": "10.5465/amj.2015.0573",
+      "citation_key": "giudici2017open",
+      "title": "Open-System Orchestration as a Relational Source of Sensing Capabilities: Evidence from a Venture Association",
+      "year": 2017,
+      "journal": "Academy of Management Journal",
+      "type": "incubator",
+      "theme": "Ecosystem and network",
+      "sub_themes": [
+        "Cognition and knowledge",
+        "Program design"
+      ],
+      "method_family": "Qualitative",
+      "method_subfamily": null,
+      "sample_unit": "Ecosystem / region"
+    },
+    {
+      "doi": "10.1093/rfs/hhx103",
+      "citation_key": "gonzlezuribe2017effects",
+      "title": "The Effects of Business Accelerators on Venture Performance: Evidence from Start-Up Chile",
+      "year": 2017,
+      "journal": "Review of Financial Studies",
+      "type": "accelerator",
+      "theme": "Cognition and knowledge",
+      "sub_themes": [
+        "Resource providers",
+        "Program design"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": null,
+      "sample_unit": "Ventures"
+    },
+    {
+      "doi": "10.1016/j.jfineco.2020.07.012",
+      "citation_key": "gonzlezuribe2020identifying",
+      "title": "Identifying and boosting \"Gazelles\": Evidence from business accelerators",
+      "year": 2020,
+      "journal": "Journal of Financial Economics",
+      "type": "accelerator",
+      "theme": "Cognition and knowledge",
+      "sub_themes": [
+        "Selection",
+        "Resource providers"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": null,
+      "sample_unit": "Ventures"
+    },
+    {
+      "doi": "10.1002/sej.1281",
+      "citation_key": "goswami2018accelerator",
+      "title": "Accelerator expertise: Understanding the intermediary role of accelerators in the development of the Bangalore entrepreneurial ecosystem",
+      "year": 2018,
+      "journal": "Strategic Entrepreneurship Journal",
+      "type": "accelerator",
+      "theme": "Ecosystem and network",
+      "sub_themes": [
+        "Cognition and knowledge",
+        "Resource providers"
+      ],
+      "method_family": "Qualitative",
+      "method_subfamily": null,
+      "sample_unit": "Ecosystem / region"
+    },
+    {
+      "doi": "10.1287/orsc.2019.1304",
+      "citation_key": "hallen2020accelerators",
+      "title": "Do Accelerators Work? If So, How?",
+      "year": 2020,
+      "journal": "Organization Science",
+      "type": "accelerator",
+      "theme": "Cognition and knowledge",
+      "sub_themes": [
+        "Selection",
+        "Legitimacy"
+      ],
+      "method_family": "Mixed methods",
+      "method_subfamily": null,
+      "sample_unit": "Ventures"
+    },
+    {
+      "doi": "10.1002/smj.3484",
+      "citation_key": "hallen2023seed",
+      "title": "Are seed accelerators status springboards for startups? Or sand traps?",
+      "year": 2023,
+      "journal": "Strategic Management Journal",
+      "type": "accelerator",
+      "theme": "Ecosystem and network",
+      "sub_themes": [
+        "Legitimacy",
+        "Selection"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": null,
+      "sample_unit": "Ventures"
+    },
+    {
+      "doi": "10.1002/smj.70103",
+      "citation_key": "howell2026lone",
+      "title": "Lone genius or lonely fool? Exploring the viability of solo-founding in entrepreneurship",
+      "year": 2026,
+      "journal": "Strategic Management Journal",
+      "type": "accelerator",
+      "theme": "Resource providers",
+      "sub_themes": [
+        "Selection"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": null,
+      "sample_unit": "Ventures"
+    },
+    {
+      "doi": "10.1002/sej.1242",
+      "citation_key": "kolympiris2017effects",
+      "title": "The Effects of Academic Incubators on University Innovation",
+      "year": 2017,
+      "journal": "Strategic Entrepreneurship Journal",
+      "type": "incubator",
+      "theme": "Resource providers",
+      "sub_themes": [
+        "Ecosystem and network",
+        "Cognition and knowledge",
+        "Program design"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": "Quasi-experimental",
+      "sample_unit": "Programs"
+    },
+    {
+      "doi": "10.1177/0001839220970936",
+      "citation_key": "krishnan2020interaction",
+      "title": "An Interaction Ritual Theory of Social Resource Exchange: Evidence from a Silicon Valley Accelerator",
+      "year": 2020,
+      "journal": "Administrative Science Quarterly",
+      "type": "accelerator",
+      "theme": "Ecosystem and network",
+      "sub_themes": [
+        "Emotion",
+        "Program design",
+        "Cohort",
+        "Identity"
+      ],
+      "method_family": "Mixed methods",
+      "method_subfamily": "Mixed methods",
+      "sample_unit": "Founders / teams"
+    },
+    {
+      "doi": "10.1016/j.jbusvent.2019.105965",
+      "citation_key": "mol2019entrepreneurial",
+      "title": "Entrepreneurial passion diversity in new venture teams: An empirical examination of short- and long-term performance implications",
+      "year": 2019,
+      "journal": "Journal of Business Venturing",
+      "type": "accelerator",
+      "theme": "Cognition and knowledge",
+      "sub_themes": [
+        "Emotion",
+        "Selection"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": null,
+      "sample_unit": "Founders / teams"
+    },
+    {
+      "doi": "10.1002/sej.70032",
+      "citation_key": "murillorojas2024hatching",
+      "title": "Hatching and Fledging? A Meta-Analysis of the Performance Effects of Business Incubators",
+      "year": 2024,
+      "journal": "Strategic Entrepreneurship Journal",
+      "type": "incubator",
+      "theme": "Resource providers",
+      "sub_themes": [
+        "Ecosystem and network",
+        "Program design",
+        "Selection",
+        "Legitimacy"
+      ],
+      "method_family": "Review",
+      "method_subfamily": "Meta-analysis",
+      "sample_unit": "Ventures"
+    },
+    {
+      "doi": "10.1177/10422587211024510",
+      "citation_key": "woolley2021influence",
+      "title": "The Influence of Incubator and Accelerator Participation on Nanotechnology Venture Success",
+      "year": 2021,
+      "journal": "Entrepreneurship Theory and Practice",
+      "type": "both",
+      "theme": "Resource providers",
+      "sub_themes": [
+        "Ecosystem and network",
+        "Program design",
+        "Selection",
+        "Legitimacy"
+      ],
+      "method_family": "Quantitative",
+      "method_subfamily": "Observational",
+      "sample_unit": "Ventures"
     }
   ]
 }

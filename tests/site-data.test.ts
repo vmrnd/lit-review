@@ -36,21 +36,19 @@ describe("site data", () => {
     }
   });
 
-  it("publishes all figures with captions", () => {
-    expect(site.figures.map((figure) => figure.slug)).toEqual([
-      "01-year-type",
-      "02-journal-type",
-      "03-coword",
-      "04-theme-by-type",
-      "05-programme-type",
-      "06-method-family",
-      "07-sample-unit",
-    ]);
+  it("ships a co-word graph for the corpus charts", () => {
+    expect(site.coword.nodes.length).toBeGreaterThan(0);
+    expect(site.coword.links.length).toBeGreaterThan(0);
+    const names = new Set(site.coword.nodes.map((node) => node.name));
+    for (const link of site.coword.links) {
+      expect(names.has(link.source)).toBe(true);
+      expect(names.has(link.target)).toBe(true);
+    }
+  });
 
-    for (const figure of site.figures) {
-      expect(figure.title.length).toBeGreaterThan(0);
-      expect(figure.caption.length).toBeGreaterThan(0);
-      expect(figure.svg).toBe(`/figures/${figure.slug}.svg`);
+  it("links every paper into Zotero", () => {
+    for (const paper of site.references) {
+      expect(paper.zoteroKey?.length).toBeGreaterThan(0);
     }
   });
 
@@ -60,7 +58,7 @@ describe("site data", () => {
   });
 
   it("includes the extracted-paper summaries", () => {
-    expect(site.extractions.length).toBeGreaterThanOrEqual(5);
+    expect(site.extractions.length).toBe(site.references.length);
     const keys = new Set(site.extractions.map((paper) => paper.citation_key));
     for (const key of [
       "krishnan2020interaction",
@@ -72,9 +70,10 @@ describe("site data", () => {
       expect(keys.has(key)).toBe(true);
     }
     for (const paper of site.extractions) {
-      expect(paper.theme.length).toBeGreaterThan(0);
+      expect(paper.themes.length).toBeGreaterThan(0);
       expect(paper.method_family.length).toBeGreaterThan(0);
       expect(paper.sample_unit.length).toBeGreaterThan(0);
+      expect(paper.methodology.length).toBeGreaterThan(0);
     }
   });
 });

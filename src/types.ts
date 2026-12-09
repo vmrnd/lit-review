@@ -26,11 +26,23 @@ export interface Paper {
   openalexId: string | null;
 }
 
-export interface Figure {
-  slug: string;
-  title: string;
-  caption: string;
-  svg: string;
+export interface CowordNode {
+  name: string;
+  value: number;
+  share: number;
+  x: number;
+  y: number;
+}
+
+export interface CowordLink {
+  source: string;
+  target: string;
+  value: number;
+}
+
+export interface Coword {
+  nodes: CowordNode[];
+  links: CowordLink[];
 }
 
 export interface Extraction {
@@ -40,11 +52,10 @@ export interface Extraction {
   year: number;
   journal: string;
   type: PaperType;
-  theme: string;
-  sub_themes: string[];
+  themes: string[];
   method_family: string;
-  method_subfamily: string | null;
   sample_unit: string;
+  methodology: string;
 }
 
 export interface YearCount {
@@ -77,7 +88,7 @@ export interface Stats {
 export interface SiteData {
   generated: string;
   stats: Stats;
-  figures: Figure[];
+  coword: Coword;
   references: Paper[];
   extractions: Extraction[];
 }

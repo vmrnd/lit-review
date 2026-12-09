@@ -1,13 +1,25 @@
 import "./style.css";
 import siteJson from "./data/site.json";
 import { interactiveSectionMarkup, mountInteractiveCharts } from "./interactive.ts";
-import type { Figure, Paper, PaperType, SiteData } from "./types.ts";
+import type { Paper, PaperType, SiteData } from "./types.ts";
 
 // Vite types JSON strings as `string`; the cast restores the union types above.
 const site = siteJson as unknown as SiteData;
 
-const corpusFigures = site.figures.filter((figure) => figure.slug < "04");
-const extractionFigures = site.figures.filter((figure) => figure.slug >= "04");
+const extractionByDoi = new Map(
+  site.extractions.map((extraction) => [extraction.doi.toLowerCase(), extraction]),
+);
+
+const themeCounts = new Map<string, number>();
+const methodCounts = new Map<string, number>();
+const sampleCounts = new Map<string, number>();
+for (const extraction of site.extractions) {
+  for (const theme of new Set(extraction.themes)) {
+    themeCounts.set(theme, (themeCounts.get(theme) ?? 0) + 1);
+  }
+  methodCounts.set(extraction.method_family, (methodCounts.get(extraction.method_family) ?? 0) + 1);
+  sampleCounts.set(extraction.sample_unit, (sampleCounts.get(extraction.sample_unit) ?? 0) + 1);
+}
 
 const BASE = import.meta.env.BASE_URL;
 
@@ -26,15 +38,34 @@ const TYPE_LABEL: Record<PaperType, string> = {
 
 type SortKey = "newest" | "oldest" | "cited" | "title";
 
+const THEME_ORDER = ["Ecosystem", "Cognition", "Resources", "Design", "Selection"];
+const METHOD_ORDER = ["Quantitative", "Qualitative", "Mixed methods", "Review"];
+const SAMPLE_ORDER = [
+  "Ventures",
+  "Founders",
+  "Programs",
+  "Ecosystem / region",
+  "Investors",
+  "Literature",
+];
+
 const state: {
   query: string;
   type: PaperType | "all";
   journal: string;
+  theme: string;
+  method: string;
+  sample: string;
+  doiSet: Set<string> | null;
   sort: SortKey;
 } = {
   query: "",
   type: "all",
   journal: "all",
+  theme: "all",
+  method: "all",
+  sample: "all",
+  doiSet: null,
   sort: "newest",
 };
 
@@ -53,27 +84,23 @@ function statItem(value: number, label: string): string {
   return `<div class="stat"><span class="stat-value">${value}</span><span class="stat-label">${label}</span></div>`;
 }
 
+function filterOptions(values: string[], counts: Map<string, number>, allLabel: string): string {
+  const options = values
+    .filter((value) => (counts.get(value) ?? 0) > 0)
+    .map(
+      (value) =>
+        `<option value="${escapeHtml(value)}">${escapeHtml(value)} (${counts.get(value)})</option>`,
+    )
+    .join("");
+  return `<option value="all">${allLabel}</option>${options}`;
+}
+
 function escapeHtml(value: string): string {
   return value
     .replaceAll("&", "&amp;")
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;");
-}
-
-function figureMarkup(figure: Figure, index: number): string {
-  const number = String(index + 1).padStart(2, "0");
-  return `
-    <figure class="figure-card">
-      <div class="figure-head">
-        <span class="figure-number">Fig. ${number}</span>
-        <h3>${escapeHtml(figure.title)}</h3>
-      </div>
-      <div class="figure-image">
-        <img src="${asset(figure.svg)}" loading="lazy" alt="${escapeHtml(figure.title)}">
-      </div>
-      <figcaption>${escapeHtml(figure.caption)}</figcaption>
-    </figure>`;
 }
 
 const app = document.querySelector<HTMLDivElement>("#app");
@@ -101,8 +128,7 @@ app.innerHTML = `
   <nav class="sitenav" aria-label="Sections">
     <div class="sitenav-inner">
       <a href="#overview">Overview</a>
-      <a href="#interactive">Interactive</a>
-      <a href="#extractions">Themes</a>
+      <a href="#charts">Charts</a>
       <a href="#papers">Papers</a>
       <a href="#downloads">Downloads</a>
       <span class="nav-spacer"></span>
@@ -118,37 +144,20 @@ app.innerHTML = `
         <p class="section-intro">
           Two literatures share a subject but not a conversation. Accelerator research clusters in
           the strategic-management and entrepreneurship journals; incubator research concentrates in
-          <em>Research Policy</em>. The figures below summarise the corpus as it stands.
+          <em>Research Policy</em>. The charts below summarise the corpus as it stands.
         </p>
-      </div>
-      <div class="figures">
-        ${corpusFigures.map(figureMarkup).join("")}
       </div>
     </section>
 
-    ${interactiveSectionMarkup(site.extractions)}
-
-    <section id="extractions" class="section">
-      <div class="section-head">
-        <p class="eyebrow">03 — Extracted set</p>
-        <h2>What the extracted papers study</h2>
-        <p class="section-intro">
-          Themes, methods, samples and programme type for the 34 papers that have structured
-          extraction JSONs. Each paper carries one main theme.
-        </p>
-      </div>
-      <div class="figures">
-        ${extractionFigures.map(figureMarkup).join("")}
-      </div>
-    </section>
+    ${interactiveSectionMarkup(site)}
 
     <section id="papers" class="section">
       <div class="section-head">
-        <p class="eyebrow">04 — Corpus</p>
+        <p class="eyebrow">03 — Corpus</p>
         <h2>Every paper in the set</h2>
         <p class="section-intro">
-          Search by title, author or journal, filter by programme type, and open a row for the
-          abstract and bibliometrics. Titles link to the DOI.
+          Search by title, author, journal, theme, method or sample, filter by programme type,
+          and open a row for the abstract and bibliometrics. Titles link to the DOI.
         </p>
       </div>
 
@@ -184,6 +193,21 @@ app.innerHTML = `
         </label>
 
         <label class="select">
+          <span>Theme</span>
+          <select id="theme">${filterOptions(THEME_ORDER, themeCounts, "All themes")}</select>
+        </label>
+
+        <label class="select">
+          <span>Method</span>
+          <select id="method">${filterOptions(METHOD_ORDER, methodCounts, "All methods")}</select>
+        </label>
+
+        <label class="select">
+          <span>Sample</span>
+          <select id="sample">${filterOptions(SAMPLE_ORDER, sampleCounts, "All samples")}</select>
+        </label>
+
+        <label class="select">
           <span>Sort</span>
           <select id="sort">
             <option value="newest">Newest first</option>
@@ -196,6 +220,7 @@ app.innerHTML = `
         <button type="button" class="reset" id="reset">Reset</button>
       </div>
 
+      <p class="chart-filter" id="chart-filter" hidden></p>
       <p class="result-count" id="result-count" aria-live="polite"></p>
 
       <div class="table-wrap">
@@ -207,6 +232,9 @@ app.innerHTML = `
               <th scope="col" class="col-authors">Authors</th>
               <th scope="col" class="col-journal">Journal</th>
               <th scope="col" class="col-type">Type</th>
+              <th scope="col" class="col-themes">Theme</th>
+              <th scope="col" class="col-method">Method</th>
+              <th scope="col" class="col-sample">Sample</th>
               <th scope="col" class="col-cites">Cited</th>
               <th scope="col" class="col-zotero">Zotero</th>
             </tr>
@@ -219,7 +247,7 @@ app.innerHTML = `
 
     <section id="downloads" class="section">
       <div class="section-head">
-        <p class="eyebrow">05 — Downloads</p>
+        <p class="eyebrow">04 — Downloads</p>
         <h2>Take the data with you</h2>
         <p class="section-intro">
           The bibliography is the source of truth; everything else is generated from it.
@@ -245,9 +273,15 @@ app.innerHTML = `
           </a>
         </li>
         <li>
+          <a href="${asset("/downloads/extractions.csv")}">
+            <span class="download-name">extractions.csv</span>
+            <span class="download-desc">Structured extraction for all ${site.extractions.length} papers: themes, method, sample and the coded content fields.</span>
+          </a>
+        </li>
+        <li>
           <a href="${asset("/downloads/lit-review-matrix.xlsx")}">
             <span class="download-name">lit-review-matrix.xlsx</span>
-            <span class="download-desc">The notes matrix, rebuilt from the Zotero notes.</span>
+            <span class="download-desc">The notes matrix, rebuilt from the Zotero notes (separate from the 96 extractions).</span>
           </a>
         </li>
         <li>
@@ -264,7 +298,7 @@ app.innerHTML = `
     <div class="sitefooter-inner">
       <p>
         Built from <code>references/references-accelerators-incubators-ft50-2015-2026.ris</code>.
-        Bibliometrics from OpenAlex. Figures and this page are generated — edit the data, not the output.
+        Bibliometrics from OpenAlex. Charts and this page are generated — edit the data, not the output.
       </p>
       <p class="footer-note">Updated ${site.generated}</p>
     </div>
@@ -278,10 +312,14 @@ function requireElement<T extends Element>(selector: string): T {
 }
 
 const tableBody = requireElement<HTMLTableSectionElement>("#paper-rows");
+const chartFilter = requireElement<HTMLParagraphElement>("#chart-filter");
 const resultCount = requireElement<HTMLParagraphElement>("#result-count");
 const emptyState = requireElement<HTMLParagraphElement>("#empty");
 const queryInput = requireElement<HTMLInputElement>("#query");
 const journalSelect = requireElement<HTMLSelectElement>("#journal");
+const themeSelect = requireElement<HTMLSelectElement>("#theme");
+const methodSelect = requireElement<HTMLSelectElement>("#method");
+const sampleSelect = requireElement<HTMLSelectElement>("#sample");
 const sortSelect = requireElement<HTMLSelectElement>("#sort");
 const typeFilters = requireElement<HTMLDivElement>("#type-filters");
 const resetButton = requireElement<HTMLButtonElement>("#reset");
@@ -347,6 +385,11 @@ function renderRow(paper: Paper): HTMLTableRowElement {
   const typeCell = el("td", "cell-type");
   typeCell.append(typeBadge(paper.type));
 
+  const extraction = extractionByDoi.get(paper.doi.toLowerCase());
+  const themes = el("td", "cell-themes", extraction ? extraction.themes.join(" · ") : "—");
+  const method = el("td", "cell-method", extraction?.method_family ?? "—");
+  const sample = el("td", "cell-sample", extraction?.sample_unit ?? "—");
+
   const cites = el("td", "cell-cites", paper.citations === null ? "—" : String(paper.citations));
 
   const zoteroCell = el("td", "cell-zotero");
@@ -358,7 +401,18 @@ function renderRow(paper: Paper): HTMLTableRowElement {
     zoteroCell.append(link);
   }
 
-  row.append(year, titleCell, authors, journal, typeCell, cites, zoteroCell);
+  row.append(
+    year,
+    titleCell,
+    authors,
+    journal,
+    typeCell,
+    themes,
+    method,
+    sample,
+    cites,
+    zoteroCell,
+  );
   return row;
 }
 
@@ -368,7 +422,7 @@ function renderDetail(paper: Paper): HTMLTableRowElement {
   row.hidden = true;
 
   const cell = el("td");
-  cell.colSpan = 7;
+  cell.colSpan = 10;
 
   const detail = el("div", "detail");
 
@@ -383,8 +437,17 @@ function renderDetail(paper: Paper): HTMLTableRowElement {
     detail.append(el("p", "detail-label", "No abstract on file."));
   }
 
+  const extraction = extractionByDoi.get(paper.doi.toLowerCase());
+  if (extraction?.methodology && extraction.methodology !== "Not reported.") {
+    detail.append(el("p", "detail-label", "Methodology"));
+    detail.append(el("p", "methodology", extraction.methodology));
+  }
+
   const meta = el("dl", "meta-grid");
   meta.append(
+    metaItem("Theme", extraction ? extraction.themes.join(" · ") : "—"),
+    metaItem("Method", extraction?.method_family ?? "—"),
+    metaItem("Sample", extraction?.sample_unit ?? "—"),
     metaItem("Published", volumeText(paper)),
     metaItem("Citations", citationText(paper)),
     metaItem("References", paper.referencesCount === null ? "—" : String(paper.referencesCount)),
@@ -412,10 +475,25 @@ function renderDetail(paper: Paper): HTMLTableRowElement {
 }
 
 function matches(paper: Paper): boolean {
+  if (state.doiSet && !state.doiSet.has(paper.doi.toLowerCase())) return false;
   if (state.type !== "all" && paper.type !== state.type) return false;
   if (state.journal !== "all" && paper.journal !== state.journal) return false;
+
+  const extraction = extractionByDoi.get(paper.doi.toLowerCase());
+  if (state.theme !== "all" && !extraction?.themes.includes(state.theme)) return false;
+  if (state.method !== "all" && extraction?.method_family !== state.method) return false;
+  if (state.sample !== "all" && extraction?.sample_unit !== state.sample) return false;
   if (!state.query) return true;
-  const haystack = [paper.title, paper.authors.join(" "), paper.journal, paper.doi]
+
+  const haystack = [
+    paper.title,
+    paper.authors.join(" "),
+    paper.journal,
+    paper.doi,
+    extraction?.themes.join(" ") ?? "",
+    extraction?.method_family ?? "",
+    extraction?.sample_unit ?? "",
+  ]
     .join(" ")
     .toLowerCase();
   return haystack.includes(state.query);
@@ -461,7 +539,79 @@ function setActiveChip(): void {
   }
 }
 
+function clearChartFilter(): void {
+  state.doiSet = null;
+  chartFilter.hidden = true;
+  chartFilter.replaceChildren();
+}
+
+function clearControls(): void {
+  state.query = "";
+  state.type = "all";
+  state.journal = "all";
+  state.theme = "all";
+  state.method = "all";
+  state.sample = "all";
+  queryInput.value = "";
+  journalSelect.value = "all";
+  themeSelect.value = "all";
+  methodSelect.value = "all";
+  sampleSelect.value = "all";
+  setActiveChip();
+}
+
+function showPapers(dois: string[]): void {
+  const unique = [...new Set(dois.map((doi) => doi.toLowerCase()))];
+  if (unique.length === 0) return;
+
+  clearControls();
+  clearChartFilter();
+  state.doiSet = new Set(unique);
+  chartFilter.hidden = false;
+  chartFilter.replaceChildren();
+
+  const clear = el("button", "chart-filter-clear", "Clear");
+  clear.type = "button";
+  clear.addEventListener("click", () => {
+    clearChartFilter();
+    renderTable();
+  });
+  chartFilter.append(
+    document.createTextNode(`Showing ${unique.length} papers from the chart. `),
+    clear,
+  );
+
+  renderTable();
+  document.getElementById("papers")?.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function revealPaper(doi: string): void {
+  let detail = tableBody.querySelector<HTMLTableRowElement>(
+    `tr.detail-row[data-doi="${CSS.escape(doi)}"]`,
+  );
+  if (!detail) {
+    clearControls();
+    clearChartFilter();
+    renderTable();
+    detail = tableBody.querySelector<HTMLTableRowElement>(
+      `tr.detail-row[data-doi="${CSS.escape(doi)}"]`,
+    );
+  }
+
+  const toggle = tableBody.querySelector<HTMLButtonElement>(
+    `.title-toggle[data-doi="${CSS.escape(doi)}"]`,
+  );
+  if (!detail || !toggle) return;
+
+  detail.hidden = false;
+  toggle.setAttribute("aria-expanded", "true");
+  toggle.closest("tr")?.classList.add("is-open");
+  history.replaceState(null, "", `#paper=${encodeURIComponent(doi)}`);
+  toggle.scrollIntoView({ block: "center", behavior: "smooth" });
+}
+
 queryInput.addEventListener("input", () => {
+  clearChartFilter();
   state.query = queryInput.value.trim().toLowerCase();
   renderTable();
 });
@@ -471,13 +621,33 @@ typeFilters.addEventListener("click", (event) => {
   if (!chip) return;
   const type = chip.dataset.type;
   if (!type) return;
+  clearChartFilter();
   state.type = type === "all" ? "all" : (type as PaperType);
   setActiveChip();
   renderTable();
 });
 
 journalSelect.addEventListener("change", () => {
+  clearChartFilter();
   state.journal = journalSelect.value;
+  renderTable();
+});
+
+themeSelect.addEventListener("change", () => {
+  clearChartFilter();
+  state.theme = themeSelect.value;
+  renderTable();
+});
+
+methodSelect.addEventListener("change", () => {
+  clearChartFilter();
+  state.method = methodSelect.value;
+  renderTable();
+});
+
+sampleSelect.addEventListener("change", () => {
+  clearChartFilter();
+  state.sample = sampleSelect.value;
   renderTable();
 });
 
@@ -487,14 +657,10 @@ sortSelect.addEventListener("change", () => {
 });
 
 resetButton.addEventListener("click", () => {
-  state.query = "";
-  state.type = "all";
-  state.journal = "all";
+  clearControls();
+  clearChartFilter();
   state.sort = "newest";
-  queryInput.value = "";
-  journalSelect.value = "all";
   sortSelect.value = "newest";
-  setActiveChip();
   renderTable();
 });
 
@@ -525,22 +691,10 @@ tableBody.addEventListener("click", (event) => {
 function openFromHash(): void {
   const params = new URLSearchParams(location.hash.slice(1));
   const doi = params.get("paper");
-  if (!doi) return;
-
-  const detail = tableBody.querySelector<HTMLTableRowElement>(
-    `tr.detail-row[data-doi="${CSS.escape(doi)}"]`,
-  );
-  const toggle = tableBody.querySelector<HTMLButtonElement>(
-    `.title-toggle[data-doi="${CSS.escape(doi)}"]`,
-  );
-  if (!detail || !toggle) return;
-
-  detail.hidden = false;
-  toggle.setAttribute("aria-expanded", "true");
-  toggle.closest("tr")?.classList.add("is-open");
-  toggle.scrollIntoView({ block: "center" });
+  if (doi) revealPaper(doi);
 }
 
 renderTable();
 openFromHash();
-mountInteractiveCharts(site.extractions);
+window.addEventListener("hashchange", openFromHash);
+mountInteractiveCharts(site, { openPaper: revealPaper, showPapers });

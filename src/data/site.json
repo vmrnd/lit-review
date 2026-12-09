@@ -263,50 +263,422 @@
       2026
     ]
   },
-  "figures": [
-    {
-      "slug": "01-year-type",
-      "title": "Papers per year by type",
-      "caption": "Accelerator studies overtake incubator studies from 2019 onward; both series stay within a handful of papers a year, so treat year-on-year movement as noise.",
-      "svg": "/figures/01-year-type.svg"
-    },
-    {
-      "slug": "02-journal-type",
-      "title": "Journal by type",
-      "caption": "Incubator research concentrates in Research Policy; accelerator research in Strategic Management Journal, JBV and Organization Science. The split is the empirical basis for treating the two literatures as distinct conversations.",
-      "svg": "/figures/02-journal-type.svg"
-    },
-    {
-      "slug": "03-coword",
-      "title": "Co-word map of titles and abstracts",
-      "caption": "Node size is document frequency; colour is the balance between accelerator and incubator papers - blue terms appear mainly in accelerator studies, orange mainly in incubator studies, pale terms in both. The literatures share impact, growth and innovation but diverge on startups and programs versus business and practice.",
-      "svg": "/figures/03-coword.svg"
-    },
-    {
-      "slug": "04-theme-by-type",
-      "title": "Main theme by programme type",
-      "caption": "Each paper carries one main theme, so counts sum to 34. Accelerator papers are the largest group in all three themes, with incubator papers present in each.",
-      "svg": "/figures/04-theme-by-type.svg"
-    },
-    {
-      "slug": "05-programme-type",
-      "title": "Programme type",
-      "caption": "21 of the 34 extracted papers study accelerators, ten incubators and three both; none is classified as neither. The extracted set is therefore noticeably accelerator-heavy.",
-      "svg": "/figures/05-programme-type.svg"
-    },
-    {
-      "slug": "06-method-family",
-      "title": "Method family",
-      "caption": "Quantitative designs dominate (21), followed by qualitative studies (8), three reviews and two mixed-methods studies.",
-      "svg": "/figures/06-method-family.svg"
-    },
-    {
-      "slug": "07-sample-unit",
-      "title": "Unit of analysis",
-      "caption": "Ventures are the unit in 15 of 34 papers; six focus on founders or teams, six on programmes, four on ecosystems or regions, two on the literature and one on investors.",
-      "svg": "/figures/07-sample-unit.svg"
-    }
-  ],
+  "coword": {
+    "nodes": [
+      {
+        "name": "accelerator",
+        "value": 53,
+        "share": 1.0,
+        "x": 372.1,
+        "y": 418.2
+      },
+      {
+        "name": "venture",
+        "value": 49,
+        "share": 0.273,
+        "x": 538.6,
+        "y": 391.0
+      },
+      {
+        "name": "entrepreneur",
+        "value": 38,
+        "share": -0.091,
+        "x": 707.2,
+        "y": 718.3
+      },
+      {
+        "name": "incubator",
+        "value": 37,
+        "share": -1.0,
+        "x": 508.7,
+        "y": 722.4
+      },
+      {
+        "name": "startup",
+        "value": 37,
+        "share": 0.576,
+        "x": 298.4,
+        "y": 432.5
+      },
+      {
+        "name": "program",
+        "value": 27,
+        "share": 0.583,
+        "x": 462.7,
+        "y": 420.4
+      },
+      {
+        "name": "business",
+        "value": 25,
+        "share": -0.36,
+        "x": 463.2,
+        "y": 797.6
+      },
+      {
+        "name": "performance",
+        "value": 24,
+        "share": 0.524,
+        "x": 385.9,
+        "y": 471.4
+      },
+      {
+        "name": "organization",
+        "value": 22,
+        "share": -0.222,
+        "x": 497.8,
+        "y": 636.8
+      },
+      {
+        "name": "ecosystem",
+        "value": 22,
+        "share": 0.667,
+        "x": 446.8,
+        "y": 472.3
+      },
+      {
+        "name": "impact",
+        "value": 20,
+        "share": 0.467,
+        "x": 442.6,
+        "y": 380.5
+      },
+      {
+        "name": "growth",
+        "value": 19,
+        "share": 0.125,
+        "x": 427.3,
+        "y": 616.6
+      },
+      {
+        "name": "innovation",
+        "value": 19,
+        "share": 0.059,
+        "x": 539.7,
+        "y": 538.2
+      },
+      {
+        "name": "resource",
+        "value": 19,
+        "share": 0.294,
+        "x": 567.3,
+        "y": 325.4
+      },
+      {
+        "name": "practice",
+        "value": 17,
+        "share": -0.25,
+        "x": 592.4,
+        "y": 686.6
+      },
+      {
+        "name": "organizational",
+        "value": 17,
+        "share": 0.6,
+        "x": 489.4,
+        "y": 497.6
+      },
+      {
+        "name": "design",
+        "value": 16,
+        "share": 0.333,
+        "x": 484.4,
+        "y": 335.8
+      },
+      {
+        "name": "funding",
+        "value": 16,
+        "share": 0.125,
+        "x": 611.8,
+        "y": 80.0
+      },
+      {
+        "name": "development",
+        "value": 16,
+        "share": 0.143,
+        "x": 569.7,
+        "y": 478.0
+      },
+      {
+        "name": "social",
+        "value": 16,
+        "share": -0.231,
+        "x": 594.0,
+        "y": 580.4
+      }
+    ],
+    "links": [
+      {
+        "source": "accelerator",
+        "target": "ecosystem",
+        "value": 18
+      },
+      {
+        "source": "accelerator",
+        "target": "performance",
+        "value": 19
+      },
+      {
+        "source": "accelerator",
+        "target": "startup",
+        "value": 29
+      },
+      {
+        "source": "accelerator",
+        "target": "organizational",
+        "value": 13
+      },
+      {
+        "source": "accelerator",
+        "target": "program",
+        "value": 22
+      },
+      {
+        "source": "accelerator",
+        "target": "impact",
+        "value": 16
+      },
+      {
+        "source": "venture",
+        "target": "ecosystem",
+        "value": 17
+      },
+      {
+        "source": "venture",
+        "target": "design",
+        "value": 13
+      },
+      {
+        "source": "venture",
+        "target": "development",
+        "value": 12
+      },
+      {
+        "source": "venture",
+        "target": "program",
+        "value": 19
+      },
+      {
+        "source": "entrepreneur",
+        "target": "practice",
+        "value": 10
+      },
+      {
+        "source": "entrepreneur",
+        "target": "social",
+        "value": 9
+      },
+      {
+        "source": "incubator",
+        "target": "business",
+        "value": 15
+      },
+      {
+        "source": "incubator",
+        "target": "organization",
+        "value": 12
+      },
+      {
+        "source": "incubator",
+        "target": "practice",
+        "value": 9
+      },
+      {
+        "source": "incubator",
+        "target": "social",
+        "value": 11
+      },
+      {
+        "source": "incubator",
+        "target": "growth",
+        "value": 10
+      },
+      {
+        "source": "startup",
+        "target": "ecosystem",
+        "value": 13
+      },
+      {
+        "source": "startup",
+        "target": "performance",
+        "value": 13
+      },
+      {
+        "source": "program",
+        "target": "impact",
+        "value": 10
+      },
+      {
+        "source": "program",
+        "target": "performance",
+        "value": 13
+      },
+      {
+        "source": "program",
+        "target": "resource",
+        "value": 8
+      },
+      {
+        "source": "program",
+        "target": "design",
+        "value": 8
+      },
+      {
+        "source": "program",
+        "target": "development",
+        "value": 7
+      },
+      {
+        "source": "program",
+        "target": "growth",
+        "value": 8
+      },
+      {
+        "source": "business",
+        "target": "practice",
+        "value": 6
+      },
+      {
+        "source": "business",
+        "target": "growth",
+        "value": 7
+      },
+      {
+        "source": "performance",
+        "target": "design",
+        "value": 7
+      },
+      {
+        "source": "performance",
+        "target": "ecosystem",
+        "value": 8
+      },
+      {
+        "source": "performance",
+        "target": "impact",
+        "value": 10
+      },
+      {
+        "source": "performance",
+        "target": "innovation",
+        "value": 9
+      },
+      {
+        "source": "performance",
+        "target": "growth",
+        "value": 8
+      },
+      {
+        "source": "organization",
+        "target": "ecosystem",
+        "value": 7
+      },
+      {
+        "source": "organization",
+        "target": "innovation",
+        "value": 6
+      },
+      {
+        "source": "organization",
+        "target": "organizational",
+        "value": 8
+      },
+      {
+        "source": "organization",
+        "target": "practice",
+        "value": 6
+      },
+      {
+        "source": "ecosystem",
+        "target": "innovation",
+        "value": 8
+      },
+      {
+        "source": "ecosystem",
+        "target": "design",
+        "value": 6
+      },
+      {
+        "source": "ecosystem",
+        "target": "development",
+        "value": 9
+      },
+      {
+        "source": "ecosystem",
+        "target": "organizational",
+        "value": 6
+      },
+      {
+        "source": "ecosystem",
+        "target": "social",
+        "value": 5
+      },
+      {
+        "source": "impact",
+        "target": "resource",
+        "value": 8
+      },
+      {
+        "source": "impact",
+        "target": "organizational",
+        "value": 5
+      },
+      {
+        "source": "impact",
+        "target": "social",
+        "value": 6
+      },
+      {
+        "source": "growth",
+        "target": "development",
+        "value": 6
+      },
+      {
+        "source": "resource",
+        "target": "development",
+        "value": 6
+      },
+      {
+        "source": "resource",
+        "target": "social",
+        "value": 5
+      },
+      {
+        "source": "resource",
+        "target": "organizational",
+        "value": 5
+      },
+      {
+        "source": "resource",
+        "target": "funding",
+        "value": 5
+      },
+      {
+        "source": "practice",
+        "target": "development",
+        "value": 5
+      },
+      {
+        "source": "practice",
+        "target": "organizational",
+        "value": 5
+      },
+      {
+        "source": "practice",
+        "target": "social",
+        "value": 5
+      },
+      {
+        "source": "organizational",
+        "target": "design",
+        "value": 4
+      },
+      {
+        "source": "organizational",
+        "target": "development",
+        "value": 5
+      }
+    ]
+  },
   "references": [
     {
       "doi": "10.1177/01492063261461512",
@@ -334,8 +706,8 @@
       "institutions": 2,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "SSGPNXE3",
-      "zoteroPdfKey": null,
+      "zoteroKey": "WF3FJDT2",
+      "zoteroPdfKey": "R46S6S7Q",
       "openalexId": "W7167733455"
     },
     {
@@ -362,8 +734,8 @@
       "institutions": 2,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "HQAUTU9V",
-      "zoteroPdfKey": null,
+      "zoteroKey": "Y8HGHEBY",
+      "zoteroPdfKey": "TQMHKAQR",
       "openalexId": "W7153180687"
     },
     {
@@ -393,8 +765,8 @@
       "institutions": 1,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "TCHGNW4P",
-      "zoteroPdfKey": null,
+      "zoteroKey": "N658ZT9D",
+      "zoteroPdfKey": "HFE86PHL",
       "openalexId": "W7133482436"
     },
     {
@@ -421,8 +793,8 @@
       "institutions": 2,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "NXLW4ZAM",
-      "zoteroPdfKey": "VRNRJM4D",
+      "zoteroKey": "JACN3MQL",
+      "zoteroPdfKey": "WUKEAQ4A",
       "openalexId": "W7225745175"
     },
     {
@@ -449,8 +821,8 @@
       "institutions": 2,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "855MVTA5",
-      "zoteroPdfKey": null,
+      "zoteroKey": "EMHJM5R7",
+      "zoteroPdfKey": "PG44DGTI",
       "openalexId": "W7204240447"
     },
     {
@@ -478,8 +850,8 @@
       "institutions": 3,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "9P2RXILK",
-      "zoteroPdfKey": null,
+      "zoteroKey": "KFLYRP5R",
+      "zoteroPdfKey": "LDW83RHS",
       "openalexId": "W7171073025"
     },
     {
@@ -506,8 +878,8 @@
       "institutions": 2,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "8KJCYURD",
-      "zoteroPdfKey": null,
+      "zoteroKey": "RKP5KLFX",
+      "zoteroPdfKey": "HZABLE2P",
       "openalexId": "W7126117069"
     },
     {
@@ -535,8 +907,8 @@
       "institutions": 1,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "NB6T6JUQ",
-      "zoteroPdfKey": null,
+      "zoteroKey": "LR7I4TBM",
+      "zoteroPdfKey": "9GCRX7SK",
       "openalexId": "W7204249847"
     },
     {
@@ -563,8 +935,8 @@
       "institutions": 2,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "3GV83PZX",
-      "zoteroPdfKey": "G6R7Q4XJ",
+      "zoteroKey": "GBIZVBT4",
+      "zoteroPdfKey": "LK86IYZG",
       "openalexId": "W7162067453"
     },
     {
@@ -592,8 +964,8 @@
       "institutions": 3,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "RKJDW48L",
-      "zoteroPdfKey": null,
+      "zoteroKey": "8BE9RT4L",
+      "zoteroPdfKey": "WFXHSEVH",
       "openalexId": "W4411666817"
     },
     {
@@ -620,8 +992,8 @@
       "institutions": 2,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "6295CNHG",
-      "zoteroPdfKey": null,
+      "zoteroKey": "3MEM5NWW",
+      "zoteroPdfKey": "MJ475SUJ",
       "openalexId": "W4413397446"
     },
     {
@@ -648,8 +1020,8 @@
       "institutions": 2,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "KX2CI94V",
-      "zoteroPdfKey": "ZRDGSV2H",
+      "zoteroKey": "2EMMUML7",
+      "zoteroPdfKey": "98FE2H6A",
       "openalexId": "W4410367884"
     },
     {
@@ -705,8 +1077,8 @@
       "institutions": 5,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "34CWEMCQ",
-      "zoteroPdfKey": "QSCVZ7EQ",
+      "zoteroKey": "F3MK4GB9",
+      "zoteroPdfKey": "QD9Q8QUQ",
       "openalexId": "W4408040535"
     },
     {
@@ -762,8 +1134,8 @@
       "institutions": 2,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "MAS3V5PY",
-      "zoteroPdfKey": "I6BJ3879",
+      "zoteroKey": "XNK26Q34",
+      "zoteroPdfKey": "YL7NRYGI",
       "openalexId": "W4410606813"
     },
     {
@@ -876,8 +1248,8 @@
       "institutions": 4,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "UUS7MJNI",
-      "zoteroPdfKey": null,
+      "zoteroKey": "755VZ6ID",
+      "zoteroPdfKey": "KG3EPVAA",
       "openalexId": "W4406795580"
     },
     {
@@ -904,8 +1276,8 @@
       "institutions": 2,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "FTQ6EB7I",
-      "zoteroPdfKey": null,
+      "zoteroKey": "TDJ9WBRV",
+      "zoteroPdfKey": "8R4P4RYR",
       "openalexId": "W4408102572"
     },
     {
@@ -932,8 +1304,8 @@
       "institutions": 2,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "367ZMD9V",
-      "zoteroPdfKey": null,
+      "zoteroKey": "YSA55C4Y",
+      "zoteroPdfKey": "YDRMQK7A",
       "openalexId": "W4407199819"
     },
     {
@@ -961,8 +1333,8 @@
       "institutions": 2,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "6UJUDRGP",
-      "zoteroPdfKey": null,
+      "zoteroKey": "UPQJZKC5",
+      "zoteroPdfKey": "M765HU47",
       "openalexId": "W4409310036"
     },
     {
@@ -1048,8 +1420,8 @@
       "institutions": 1,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "J8LHFBCC",
-      "zoteroPdfKey": null,
+      "zoteroKey": "VZ9A5DDD",
+      "zoteroPdfKey": "PL23SVX4",
       "openalexId": "W4390563450"
     },
     {
@@ -1079,8 +1451,8 @@
       "institutions": 4,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "R559D34E",
-      "zoteroPdfKey": null,
+      "zoteroKey": "IZ5WD5FS",
+      "zoteroPdfKey": "YLISWGA6",
       "openalexId": "W4404961414"
     },
     {
@@ -1135,8 +1507,8 @@
       "institutions": 5,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "5KWAJY6C",
-      "zoteroPdfKey": null,
+      "zoteroKey": "P6FXKHDC",
+      "zoteroPdfKey": "NU2PNJPV",
       "openalexId": "W4400439917"
     },
     {
@@ -1164,8 +1536,8 @@
       "institutions": 1,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "VU4ZGRNK",
-      "zoteroPdfKey": null,
+      "zoteroKey": "U5WCGCW5",
+      "zoteroPdfKey": "FMWR4D5K",
       "openalexId": "W4398168833"
     },
     {
@@ -1191,8 +1563,8 @@
       "institutions": 1,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "X9GSV98C",
-      "zoteroPdfKey": null,
+      "zoteroKey": "SUY2QL8H",
+      "zoteroPdfKey": "LXUPDHG7",
       "openalexId": "W4392119665"
     },
     {
@@ -1220,8 +1592,8 @@
       "institutions": 2,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "EJDK4CEW",
-      "zoteroPdfKey": null,
+      "zoteroKey": "H4382XVL",
+      "zoteroPdfKey": "P2Y99RBW",
       "openalexId": "W4396631449"
     },
     {
@@ -1249,8 +1621,8 @@
       "institutions": 3,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "S9HX4MK5",
-      "zoteroPdfKey": null,
+      "zoteroKey": "Z3S3J6X3",
+      "zoteroPdfKey": "JMMBA9WD",
       "openalexId": "W4391653844"
     },
     {
@@ -1305,8 +1677,8 @@
       "institutions": 1,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "JRGR3A3Y",
-      "zoteroPdfKey": null,
+      "zoteroKey": "MKQEBLDD",
+      "zoteroPdfKey": "TRZMY3KQ",
       "openalexId": "W4389388390"
     },
     {
@@ -1446,8 +1818,8 @@
       "institutions": 1,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "VUYEVIIL",
-      "zoteroPdfKey": null,
+      "zoteroKey": "2M7JHJQ6",
+      "zoteroPdfKey": "DG8HXGXN",
       "openalexId": "W4383102896"
     },
     {
@@ -1474,8 +1846,8 @@
       "institutions": 2,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "6CNAMWXP",
-      "zoteroPdfKey": null,
+      "zoteroKey": "78C6BCER",
+      "zoteroPdfKey": "7L8NFB2B",
       "openalexId": "W4361003989"
     },
     {
@@ -1502,8 +1874,8 @@
       "institutions": 2,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "4FUTR8D6",
-      "zoteroPdfKey": null,
+      "zoteroKey": "I8Z8BTIX",
+      "zoteroPdfKey": "G9EBS6R9",
       "openalexId": "W4289550425"
     },
     {
@@ -1557,8 +1929,8 @@
       "institutions": 1,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "2T4EDK96",
-      "zoteroPdfKey": null,
+      "zoteroKey": "KK2WJ77F",
+      "zoteroPdfKey": "LE2LDYYJ",
       "openalexId": "W4281783243"
     },
     {
@@ -1588,8 +1960,8 @@
       "institutions": 2,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "6ZW2N8ZK",
-      "zoteroPdfKey": null,
+      "zoteroKey": "ADWWWGX7",
+      "zoteroPdfKey": "XGPTSPI8",
       "openalexId": "W4280619863"
     },
     {
@@ -1615,8 +1987,8 @@
       "institutions": 1,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "74WU57Q6",
-      "zoteroPdfKey": null,
+      "zoteroKey": "ZNAILQMC",
+      "zoteroPdfKey": "DCDAEYE6",
       "openalexId": "W4282824036"
     },
     {
@@ -1642,8 +2014,8 @@
       "institutions": 2,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "ENWHVARW",
-      "zoteroPdfKey": null,
+      "zoteroKey": "3N3AEUV2",
+      "zoteroPdfKey": "TRF9C9BW",
       "openalexId": "W4200560400"
     },
     {
@@ -1671,8 +2043,8 @@
       "institutions": 2,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "Y2B4XX7M",
-      "zoteroPdfKey": null,
+      "zoteroKey": "5Q29NKHG",
+      "zoteroPdfKey": "LL3R5LXC",
       "openalexId": "W4200093058"
     },
     {
@@ -1756,8 +2128,8 @@
       "institutions": 4,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "DFFV837A",
-      "zoteroPdfKey": null,
+      "zoteroKey": "LZFJYIV6",
+      "zoteroPdfKey": "7AKTNTML",
       "openalexId": "W3130590547"
     },
     {
@@ -1783,8 +2155,8 @@
       "institutions": 0,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "V6NSUAMM",
-      "zoteroPdfKey": null,
+      "zoteroKey": "BAN6BZ4C",
+      "zoteroPdfKey": "RSNWEHI3",
       "openalexId": "W3167171358"
     },
     {
@@ -1813,8 +2185,8 @@
       "institutions": 4,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "HPG4FPBH",
-      "zoteroPdfKey": null,
+      "zoteroKey": "5EXFB4G3",
+      "zoteroPdfKey": "GC9ED7RA",
       "openalexId": "W3217449226"
     },
     {
@@ -1872,8 +2244,8 @@
       "institutions": 5,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "FD9N277P",
-      "zoteroPdfKey": null,
+      "zoteroKey": "HWKB9X6S",
+      "zoteroPdfKey": "C27EKD8U",
       "openalexId": "W4206492188"
     },
     {
@@ -1899,8 +2271,8 @@
       "institutions": 1,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "PLKL9FA9",
-      "zoteroPdfKey": null,
+      "zoteroKey": "GPKPDMNL",
+      "zoteroPdfKey": "5JQXMM6L",
       "openalexId": "W3176518677"
     },
     {
@@ -1927,8 +2299,8 @@
       "institutions": 1,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "FKFL3HP2",
-      "zoteroPdfKey": null,
+      "zoteroKey": "Z5TT4P69",
+      "zoteroPdfKey": "846DUJ8H",
       "openalexId": "W3161263610"
     },
     {
@@ -1954,8 +2326,8 @@
       "institutions": 1,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "W2UK8RAM",
-      "zoteroPdfKey": null,
+      "zoteroKey": "TB9S4XRA",
+      "zoteroPdfKey": "9WAHZF65",
       "openalexId": "W3120215564"
     },
     {
@@ -2072,8 +2444,8 @@
       "institutions": 3,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "PG9PVAVG",
-      "zoteroPdfKey": null,
+      "zoteroKey": "RAHM2329",
+      "zoteroPdfKey": "9HAU3XPI",
       "openalexId": "W3013709793"
     },
     {
@@ -2213,8 +2585,8 @@
       "institutions": 4,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "Q6HVA3V7",
-      "zoteroPdfKey": null,
+      "zoteroKey": "932FE5JW",
+      "zoteroPdfKey": "GFUMTB66",
       "openalexId": "W3095049595"
     },
     {
@@ -2327,8 +2699,8 @@
       "institutions": 4,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "PBLNP8MU",
-      "zoteroPdfKey": null,
+      "zoteroKey": "UH8Z9UXT",
+      "zoteroPdfKey": "G6YL44XP",
       "openalexId": "W2613229639"
     },
     {
@@ -2357,8 +2729,8 @@
       "institutions": 6,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "7L28T7A9",
-      "zoteroPdfKey": null,
+      "zoteroKey": "XKPF88RV",
+      "zoteroPdfKey": "NFA8ZXRQ",
       "openalexId": "W2974576538"
     },
     {
@@ -2445,8 +2817,8 @@
       "institutions": 4,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "A4YBZT84",
-      "zoteroPdfKey": null,
+      "zoteroKey": "EW45C4K2",
+      "zoteroPdfKey": "UV8SSHBU",
       "openalexId": "W2966032759"
     },
     {
@@ -2474,8 +2846,8 @@
       "institutions": 2,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "JXA5YUTI",
-      "zoteroPdfKey": null,
+      "zoteroKey": "RFU353BX",
+      "zoteroPdfKey": "IXENA9IR",
       "openalexId": "W2980723829"
     },
     {
@@ -2529,8 +2901,8 @@
       "institutions": 2,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "2R7F8N4P",
-      "zoteroPdfKey": null,
+      "zoteroKey": "KJ4MCI2E",
+      "zoteroPdfKey": "XISLZVX7",
       "openalexId": "W2910162792"
     },
     {
@@ -2557,8 +2929,8 @@
       "institutions": 2,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "SFJDSRBK",
-      "zoteroPdfKey": null,
+      "zoteroKey": "VAUAN5N4",
+      "zoteroPdfKey": "UVGVW323",
       "openalexId": "W2937308623"
     },
     {
@@ -2586,8 +2958,8 @@
       "institutions": 4,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "WGL8XULZ",
-      "zoteroPdfKey": null,
+      "zoteroKey": "NXCKGFNX",
+      "zoteroPdfKey": "VC32ARH2",
       "openalexId": "W2935707012"
     },
     {
@@ -2703,8 +3075,8 @@
       "institutions": 3,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "QT8YUQWN",
-      "zoteroPdfKey": null,
+      "zoteroKey": "C2SUR94G",
+      "zoteroPdfKey": "ECMSCS7Y",
       "openalexId": "W2783761589"
     },
     {
@@ -2731,8 +3103,8 @@
       "institutions": 3,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "H3UFUIFN",
-      "zoteroPdfKey": null,
+      "zoteroKey": "8VICK67J",
+      "zoteroPdfKey": "XFE9UMZD",
       "openalexId": "W2811096512"
     },
     {
@@ -2759,8 +3131,8 @@
       "institutions": 2,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "FHYIPGWB",
-      "zoteroPdfKey": null,
+      "zoteroKey": "4N2RTVDA",
+      "zoteroPdfKey": "PRT2ARMN",
       "openalexId": "W2893813986"
     },
     {
@@ -2818,8 +3190,8 @@
       "institutions": 1,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "KQQD5JP3",
-      "zoteroPdfKey": null,
+      "zoteroKey": "P27NEGUT",
+      "zoteroPdfKey": "UJU547X4",
       "openalexId": "W2900887934"
     },
     {
@@ -2991,8 +3363,8 @@
       "institutions": 1,
       "openAccess": false,
       "hasPdf": true,
-      "zoteroKey": "6ABSWLCS",
-      "zoteroPdfKey": null,
+      "zoteroKey": "7FCBF9SK",
+      "zoteroPdfKey": "DIIV9AWG",
       "openalexId": "W2042737911"
     },
     {
@@ -3051,8 +3423,8 @@
       "institutions": 3,
       "openAccess": true,
       "hasPdf": true,
-      "zoteroKey": "CQT4UGTU",
-      "zoteroPdfKey": null,
+      "zoteroKey": "KXYNM7JE",
+      "zoteroPdfKey": "8FM99TXT",
       "openalexId": "W2021782229"
     }
   ],
@@ -3064,15 +3436,88 @@
       "year": 2025,
       "journal": "Journal of Management Studies",
       "type": "incubator",
-      "theme": "Ecosystem and network",
-      "sub_themes": [
-        "Gender and inclusion",
-        "Legitimacy",
-        "Identity"
+      "themes": [
+        "Selection",
+        "Ecosystem"
       ],
       "method_family": "Qualitative",
-      "method_subfamily": null,
-      "sample_unit": "Programs"
+      "sample_unit": "Programs",
+      "methodology": "In-depth longitudinal qualitative single-case study with inductive coding, temporal bracketing and process theorizing."
+    },
+    {
+      "doi": "10.1111/etap.12145",
+      "citation_key": "adomdza2016choosing",
+      "title": "Choosing between a Student-Run and Professionally Managed Venture Accelerator",
+      "year": 2016,
+      "journal": "Entrepreneurship Theory and Practice",
+      "type": "accelerator",
+      "themes": [
+        "Design",
+        "Resources"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Programs",
+      "methodology": "A disguised teaching case: a narrative account of one university accelerator (EBU-eLab) from its 2006 business-plan competition origins to early 2011, written as a decision case for classroom discussion. No research design, sampling frame or formal analytical procedure is described."
+    },
+    {
+      "doi": "10.1287/orsc.2022.16562",
+      "citation_key": "agarwal2023mobile",
+      "title": "Mobile Money as a Stepping Stone to Financial Inclusion: How Digital Multisided Platforms Fill Institutional Voids",
+      "year": 2023,
+      "journal": "Organization Science",
+      "type": "incubator",
+      "themes": [
+        "Ecosystem",
+        "Resources"
+      ],
+      "method_family": "Mixed methods",
+      "sample_unit": "Ecosystem / region",
+      "methodology": "Mixed methods: a canonical two-period difference-in-differences design around central-bank reforms that let nonbanks operate mobile money platforms, with coarsened exact matching, supplemented by qualitative interviews and documentary evidence on mechanisms."
+    },
+    {
+      "doi": "10.1002/sej.70025",
+      "citation_key": "altmeier2026it",
+      "title": "It's a match! Similarity in personality traits in the business angel-founder dyad and follow-on funding",
+      "year": 2026,
+      "journal": "Strategic Entrepreneurship Journal",
+      "type": "incubator",
+      "themes": [
+        "Cognition",
+        "Resources"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Ventures",
+      "methodology": "Machine learning (InferSent sentence embeddings plus ridge regression) trained on Reddit text to infer Big Five scores from Twitter posts, followed by logistic regressions of follow-on funding on trait-specific dyadic similarity. Robustness includes a probit sample-selection model, Oster (2019) omitted-variable-bias analysis, full-team subsamples, conditional logit with angel fixed effects and geographical splits."
+    },
+    {
+      "doi": "10.1016/j.jbusvent.2019.105967",
+      "citation_key": "amezcua2019organizational",
+      "title": "Organizational sponsorship and the economics of place: How regional urbanization and localization shape incubator outcomes",
+      "year": 2019,
+      "journal": "Journal of Business Venturing",
+      "type": "incubator",
+      "themes": [
+        "Ecosystem",
+        "Resources"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Ventures",
+      "methodology": "A quantitative, quasi-experimental survival analysis of a population-level panel of U.S. incubated and matched non-incubated firms observed from 1997 to 2007, using coarsened exact matching to construct the counterfactual."
+    },
+    {
+      "doi": "10.1287/orsc.2021.16075",
+      "citation_key": "amin2024search",
+      "title": "In Search of a Soft Landing: How Premigration Work Attainments Influence Identity Transformation Processes of Refugee Entrepreneurs",
+      "year": 2024,
+      "journal": "Organization Science",
+      "type": "incubator",
+      "themes": [
+        "Cognition",
+        "Design"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Founders",
+      "methodology": "Inductive ethnography in a Dutch incubator for refugees with entrepreneurial ambitions, with the first author as an active participant observer holding operational and supervisory roles over 11 months; life-story interviews and processual observation were combined with retrospective accounts."
     },
     {
       "doi": "10.1287/orsc.2020.1367",
@@ -3081,15 +3526,13 @@
       "year": 2020,
       "journal": "Organization Science",
       "type": "incubator",
-      "theme": "Cognition and knowledge",
-      "sub_themes": [
-        "Gender and inclusion",
-        "Resource providers",
-        "Program design"
+      "themes": [
+        "Cognition",
+        "Selection"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": null,
-      "sample_unit": "Ventures"
+      "sample_unit": "Ventures",
+      "methodology": "Two studies in a single business incubator: Study 1 is a matched, two-period case-control design estimated with an inverse-probability-weighted average treatment effect; Study 2 uses two-stage least squares instrumental-variable models exploiting random assignment of mentors."
     },
     {
       "doi": "10.1287/orsc.2020.1390",
@@ -3098,14 +3541,13 @@
       "year": 2020,
       "journal": "Organization Science",
       "type": "accelerator",
-      "theme": "Ecosystem and network",
-      "sub_themes": [
+      "themes": [
         "Selection",
-        "Cognition and knowledge"
+        "Ecosystem"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": null,
-      "sample_unit": "Ventures"
+      "sample_unit": "Ventures",
+      "methodology": "Quasi-experimental difference-in-differences design exploiting country-level regulatory reforms, with triple-difference and split-sample robustness checks."
     },
     {
       "doi": "10.1002/smj.3581",
@@ -3114,15 +3556,13 @@
       "year": 2024,
       "journal": "Strategic Management Journal",
       "type": "accelerator",
-      "theme": "Cognition and knowledge",
-      "sub_themes": [
-        "Program design",
-        "Cohort",
-        "Selection"
+      "themes": [
+        "Design",
+        "Cognition"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": null,
-      "sample_unit": "Ventures"
+      "sample_unit": "Ventures",
+      "methodology": "Large-sample observational comparison of startups that were selected into an accelerator and participated against startups that were selected but not accelerated, estimated with inverse probability of treatment weighting; boundary conditions examined with split-sample analyses."
     },
     {
       "doi": "10.1016/j.respol.2022.104669",
@@ -3131,15 +3571,13 @@
       "year": 2022,
       "journal": "Research Policy",
       "type": "accelerator",
-      "theme": "Resource providers",
-      "sub_themes": [
-        "Gender and inclusion",
-        "Program design",
-        "Ecosystem and network"
+      "themes": [
+        "Selection",
+        "Design"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": null,
-      "sample_unit": "Founders / teams"
+      "sample_unit": "Founders",
+      "methodology": "Explanatory cross-sectional study combining descriptive macro data with a founder survey, using mean comparisons, OLS regressions and parallel mediation analysis."
     },
     {
       "doi": "10.1002/smj.3665",
@@ -3148,15 +3586,12 @@
       "year": 2024,
       "journal": "Strategic Management Journal",
       "type": "accelerator",
-      "theme": "Cognition and knowledge",
-      "sub_themes": [
-        "Cohort",
-        "Program design",
-        "Selection"
+      "themes": [
+        "Design"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": null,
-      "sample_unit": "Ventures"
+      "sample_unit": "Ventures",
+      "methodology": "Bayesian hierarchical variance decomposition of startup fundraising across accelerators, managers and cohorts."
     },
     {
       "doi": "10.1002/smj.3664",
@@ -3165,15 +3600,29 @@
       "year": 2024,
       "journal": "Strategic Management Journal",
       "type": "both",
-      "theme": "Resource providers",
-      "sub_themes": [
-        "Cognition and knowledge",
-        "Ecosystem and network",
-        "Selection"
+      "themes": [
+        "Resources",
+        "Ecosystem"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": null,
-      "sample_unit": "Ecosystem / region"
+      "sample_unit": "Ecosystem / region",
+      "methodology": "Instrumental-variable (two-stage least squares) design at the metropolitan and project level, combined with a battery of alternative designs including propensity score matching, a stacked event study with staggered makerspace entry and distance-based models."
+    },
+    {
+      "doi": "10.1016/j.respol.2026.105461",
+      "citation_key": "battaglia2026entrepreneurs",
+      "title": "Entrepreneurs-as-Scientists and entrepreneurial team formation strategies: A randomized control trial experiment",
+      "year": 2026,
+      "journal": "Research Policy",
+      "type": "incubator",
+      "themes": [
+        "Cognition",
+        "Resources",
+        "Design"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Founders",
+      "methodology": "A randomized controlled trial embedded in a field experiment within an Italian pre-incubation programme. Startups were randomly assigned to a treatment group taught to apply the E-a-S framework to market-validation decisions or a control group taught the same tools and content through heuristic, trial-and-error approaches. Team composition was tracked at 18 observation points over 64 weeks and analysed with panel OLS and Poisson regressions including instructor and time fixed effects and standard errors clustered at the instructor-intervention level."
     },
     {
       "doi": "10.1016/j.jbusvent.2023.106299",
@@ -3182,14 +3631,13 @@
       "year": 2023,
       "journal": "Journal of Business Venturing",
       "type": "accelerator",
-      "theme": "Ecosystem and network",
-      "sub_themes": [
-        "Emotion",
-        "Cohort"
+      "themes": [
+        "Ecosystem",
+        "Selection"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": null,
-      "sample_unit": "Founders / teams"
+      "sample_unit": "Founders",
+      "methodology": "Longitudinal social network analysis using a stochastic actor-oriented model (SIENA) on four waves of panel data, supported by a simulation-based decomposition of network autocorrelation."
     },
     {
       "doi": "10.1177/10422587211028736",
@@ -3198,14 +3646,13 @@
       "year": 2021,
       "journal": "Entrepreneurship Theory and Practice",
       "type": "both",
-      "theme": "Resource providers",
-      "sub_themes": [
-        "Ecosystem and network",
-        "Cognition and knowledge"
+      "themes": [
+        "Resources",
+        "Ecosystem"
       ],
       "method_family": "Review",
-      "method_subfamily": null,
-      "sample_unit": "Literature"
+      "sample_unit": "Literature",
+      "methodology": "Systematic literature review with a constructive critique, followed by conceptual theory development proposing a relational (helping) framework."
     },
     {
       "doi": "10.1002/sej.1541",
@@ -3214,14 +3661,12 @@
       "year": 2025,
       "journal": "Strategic Entrepreneurship Journal",
       "type": "incubator",
-      "theme": "Cognition and knowledge",
-      "sub_themes": [
-        "Identity",
-        "Legitimacy"
+      "themes": [
+        "Cognition"
       ],
       "method_family": "Qualitative",
-      "method_subfamily": null,
-      "sample_unit": "Founders / teams"
+      "sample_unit": "Founders",
+      "methodology": "Inductive, interpretive qualitative study inspired by grounded theory, based on semi-structured interviews and presented with a Gioia data structure."
     },
     {
       "doi": "10.1257/aer.p20171010",
@@ -3230,13 +3675,27 @@
       "year": 2017,
       "journal": "American Economic Review (Papers & Proceedings)",
       "type": "incubator",
-      "theme": "Cognition and knowledge",
-      "sub_themes": [
+      "themes": [
+        "Cognition",
         "Selection"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": null,
-      "sample_unit": "Ventures"
+      "sample_unit": "Ventures",
+      "methodology": "Quantitative observational study of one incubator's applicant and milestone records, combined with hand-coded mentor comments, estimated with OLS regressions."
+    },
+    {
+      "doi": "10.1002/sej.1332",
+      "citation_key": "burton2019organizational",
+      "title": "The organizational design of entrepreneurial ventures",
+      "year": 2019,
+      "journal": "Strategic Entrepreneurship Journal",
+      "type": "both",
+      "themes": [
+        "Design"
+      ],
+      "method_family": "Review",
+      "sample_unit": "Literature",
+      "methodology": "Editorial introduction and narrative review: a conceptual synthesis of the six special-issue articles, organised by level of analysis and by three design elements, situated in the wider literature."
     },
     {
       "doi": "10.1177/1042258720915798",
@@ -3245,14 +3704,43 @@
       "year": 2020,
       "journal": "Entrepreneurship Theory and Practice",
       "type": "incubator",
-      "theme": "Ecosystem and network",
-      "sub_themes": [
-        "Cognition and knowledge",
-        "Program design"
+      "themes": [
+        "Ecosystem",
+        "Design"
       ],
       "method_family": "Qualitative",
-      "method_subfamily": null,
-      "sample_unit": "Programs"
+      "sample_unit": "Programs",
+      "methodology": "Exploratory, inductive single-case study (interpretive qualitative design) of one incubator treated as an extreme case, with longitudinal immersion over 51 months and iterative coding between data and theory."
+    },
+    {
+      "doi": "10.1016/j.aos.2023.101479",
+      "citation_key": "casarin2023calculative",
+      "title": "Calculative frames, compromising metrics, and the multiple values of innovation: The case of technology incubation in the UK",
+      "year": 2023,
+      "journal": "Accounting, Organizations and Society",
+      "type": "incubator",
+      "themes": [
+        "Design",
+        "Ecosystem"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Programs",
+      "methodology": "Qualitative multiple-case study of seven UK university technology incubators, combining semi-structured interviews with internal budgeting and strategy documents; analysis moved from narrative thematisation to a theory-laden coding of calculative frames."
+    },
+    {
+      "doi": "10.1002/sej.1351",
+      "citation_key": "chan2020differences",
+      "title": "Do differences among accelerators explain differences in the performance of member ventures? Evidence from 117 accelerators in 22 countries",
+      "year": 2020,
+      "journal": "Strategic Entrepreneurship Journal",
+      "type": "accelerator",
+      "themes": [
+        "Resources",
+        "Ecosystem"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Programs",
+      "methodology": "Quantitative variance decomposition analysis (VDA) using multilevel mixed-effects linear and probit models with ventures nested in industry, accelerator and country, estimated on a global accelerator dataset; robustness checks include accepted versus rejected applicant subsamples, binary change outcomes, venture-headquarters fixed effects, Heckman inverse Mills ratio selection controls and alternative nesting."
     },
     {
       "doi": "10.1002/smj.70032",
@@ -3261,14 +3749,44 @@
       "year": 2025,
       "journal": "Strategic Management Journal",
       "type": "accelerator",
-      "theme": "Cognition and knowledge",
-      "sub_themes": [
-        "Selection",
-        "Program design"
+      "themes": [
+        "Cognition",
+        "Selection"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": null,
-      "sample_unit": "Ventures"
+      "sample_unit": "Ventures",
+      "methodology": "Large-sample observational study combining inverse probability of treatment weighted (IPTW) regression with graphical distributional analysis on a matched sample."
+    },
+    {
+      "doi": "10.1002/smj.2987",
+      "citation_key": "chatterji2019advice",
+      "title": "When does advice impact startup performance?",
+      "year": 2019,
+      "journal": "Strategic Management Journal",
+      "type": "accelerator",
+      "themes": [
+        "Cognition",
+        "Resources"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Ventures",
+      "methodology": "A randomised field experiment embedded in a three-day executive retreat for growth-stage Indian software founders. The 100 participating founders were randomly paired into 50 dyads and advised each other for two days. Outcomes were measured about 10 months and 24 months later using difference-in-differences GLS models with firm random effects for employment growth and cross-sectional logistic regressions for survival, with pair-clustered standard errors and extensive robustness and alternative-mechanism checks."
+    },
+    {
+      "doi": "10.1016/j.respol.2021.104471",
+      "citation_key": "chen2021technology",
+      "title": "Technology transfer systems and modes of national research institutes: evidence from the Chinese academy of sciences",
+      "year": 2021,
+      "journal": "Research Policy",
+      "type": "incubator",
+      "themes": [
+        "Ecosystem",
+        "Design",
+        "Resources"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Programs",
+      "methodology": "Qualitative single-case study of the CAS that combines a chronological review of transfer policies with a thematic synthesis of documents, reports, websites, expert interviews and literature; an international comparison of 11 research institutes from eight developed economies provides a descriptive benchmark."
     },
     {
       "doi": "10.5465/amj.2022.1126",
@@ -3277,15 +3795,28 @@
       "year": 2025,
       "journal": "Academy of Management Journal",
       "type": "incubator",
-      "theme": "Cognition and knowledge",
-      "sub_themes": [
-        "Emotion",
-        "Identity",
-        "Legitimacy"
+      "themes": [
+        "Cognition"
       ],
       "method_family": "Qualitative",
-      "method_subfamily": null,
-      "sample_unit": "Founders / teams"
+      "sample_unit": "Founders",
+      "methodology": "Inductive, longitudinal qualitative study using a grounded theory approach, following entrepreneurs weekly through an incubation programme and building a process model."
+    },
+    {
+      "doi": "10.1016/j.respol.2024.104975",
+      "citation_key": "clayton2024mentored",
+      "title": "Mentored without incubation: Start-up survival, funding, and the role of entrepreneurial support organization services",
+      "year": 2024,
+      "journal": "Research Policy",
+      "type": "incubator",
+      "themes": [
+        "Resources",
+        "Design",
+        "Cognition"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Ventures",
+      "methodology": "Quantitative observational study of a firm population with coarsened exact matching (CEM) to build two control groups: a full-population match and a match restricted to firms using local incubators. Cumulative funding is modelled with OLS including five-year establishment-date fixed effects; survival is modelled with discrete-time event history analysis (complementary log-log with a Gaussian frailty term and logarithmic duration dependence). Robustness checks include a serial-entrepreneur interaction to test signalling and a two-part (logit plus OLS) model."
     },
     {
       "doi": "10.1177/0001839218782131",
@@ -3294,13 +3825,13 @@
       "year": 2018,
       "journal": "Administrative Science Quarterly",
       "type": "accelerator",
-      "theme": "Cognition and knowledge",
-      "sub_themes": [
-        "Program design"
+      "themes": [
+        "Design",
+        "Cognition"
       ],
       "method_family": "Qualitative",
-      "method_subfamily": null,
-      "sample_unit": "Programs"
+      "sample_unit": "Programs",
+      "methodology": "Inductive, nested multiple-case study (qualitative theory building), with ventures nested inside accelerator programs and informants sampled at accelerator, venture and mentor levels."
     },
     {
       "doi": "10.1016/j.respol.2019.04.003",
@@ -3309,16 +3840,44 @@
       "year": 2019,
       "journal": "Research Policy",
       "type": "accelerator",
-      "theme": "Resource providers",
-      "sub_themes": [
-        "Program design",
-        "Cohort",
-        "Selection",
-        "Ecosystem and network"
+      "themes": [
+        "Design",
+        "Selection"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": null,
-      "sample_unit": "Programs"
+      "sample_unit": "Programs",
+      "methodology": "Descriptive, exploratory cross-sectional observational study combining a proprietary program-level survey with extensive qualitative fieldwork, analysed with probit and OLS regressions. The authors are explicit that the estimates are equilibrium associations, not causal effects."
+    },
+    {
+      "doi": "10.1177/00187267241310701",
+      "citation_key": "dey2025collaborative",
+      "title": "Collaborative spaces as places-of-entrepreneuring: A phenomenological investigation of entrepreneurs' place-making experiences and practices",
+      "year": 2025,
+      "journal": "Human Relations",
+      "type": "incubator",
+      "themes": [
+        "Cognition",
+        "Design",
+        "Ecosystem"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Founders",
+      "methodology": "Interpretive phenomenological single-case study with a longitudinal design, combining repeated interviews, participant observation in which the lead author worked inside the space, and documents; analysis proceeded through immersive reading, per-participant summaries, cross-participant comparison and team deliberation to consensus, cycling between data and the phenomenology-of-place literature."
+    },
+    {
+      "doi": "10.1016/j.respol.2025.105234",
+      "citation_key": "dme2025variations",
+      "title": "Variations in innovation strategies for sustainable development: Sustainable innovation policy instrument mixes of ten small OECD countries across five sectors",
+      "year": 2025,
+      "journal": "Research Policy",
+      "type": "incubator",
+      "themes": [
+        "Ecosystem",
+        "Resources"
+      ],
+      "method_family": "Mixed methods",
+      "sample_unit": "Ecosystem / region",
+      "methodology": "Comparative large-n content analysis of 1,722 sustainable innovation policy interventions coded into 44 policy tool categories and mapped onto the stages of the FAMIS framework, followed by correspondence analysis of the country by policy-tool contingency table."
     },
     {
       "doi": "10.1177/0149206317690584",
@@ -3327,14 +3886,28 @@
       "year": 2017,
       "journal": "Journal of Management",
       "type": "accelerator",
-      "theme": "Resource providers",
-      "sub_themes": [
-        "Selection",
-        "Ecosystem and network"
+      "themes": [
+        "Resources",
+        "Selection"
       ],
       "method_family": "Review",
-      "method_subfamily": null,
-      "sample_unit": "Literature"
+      "sample_unit": "Literature",
+      "methodology": "Structured narrative literature review with a road map for future research, organised by funding mechanism and by three levels of analysis."
+    },
+    {
+      "doi": "10.1002/sej.1494",
+      "citation_key": "dumont2024fulfilling",
+      "title": "Fulfilling the process promise in new venture creation research: The ethnography/accelerator approach",
+      "year": 2024,
+      "journal": "Strategic Entrepreneurship Journal",
+      "type": "accelerator",
+      "themes": [
+        "Cognition",
+        "Design"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Programs",
+      "methodology": "A methodological article that problematizes three characteristics of new venture creation as challenges of accessibility, multivocality and reflexivity, connects each to ethnographic strategies, and illustrates the framework with an 18-month full-time ethnography at one European accelerator plus a review of nine recent ethnographies conducted at accelerators."
     },
     {
       "doi": "10.5465/amj.2019.0128",
@@ -3343,14 +3916,13 @@
       "year": 2020,
       "journal": "Academy of Management Journal",
       "type": "accelerator",
-      "theme": "Cognition and knowledge",
-      "sub_themes": [
-        "Emotion",
+      "themes": [
+        "Cognition",
         "Selection"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": null,
-      "sample_unit": "Investors"
+      "sample_unit": "Investors",
+      "methodology": "Two complementary studies: an archival analysis of accelerator Demo Days using logistic regression, and a randomized between-subjects experiment that induces mood and measures its mediating role."
     },
     {
       "doi": "10.5465/amj.2012.0463",
@@ -3359,14 +3931,44 @@
       "year": 2015,
       "journal": "Academy of Management Journal",
       "type": "incubator",
-      "theme": "Ecosystem and network",
-      "sub_themes": [
-        "Resource providers",
-        "Program design"
+      "themes": [
+        "Ecosystem",
+        "Resources"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": null,
-      "sample_unit": "Programs"
+      "sample_unit": "Programs",
+      "methodology": "Cross-national quantitative study of incubator service portfolios, combining hypotheses from institutional theory with a survey-based regression design and supplementary qualitative fieldwork in seven countries."
+    },
+    {
+      "doi": "10.1002/smj.70064",
+      "citation_key": "dutt2026overcoming",
+      "title": "Overcoming barriers? The mixed results of social innovation accelerator programs for women entrepreneurs",
+      "year": 2026,
+      "journal": "Strategic Management Journal",
+      "type": "accelerator",
+      "themes": [
+        "Selection",
+        "Design",
+        "Ecosystem"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Ventures",
+      "methodology": "Abductive, mixed-source quantitative design: OLS models with country-clustered standard errors on pooled cross-sectional GALI survey data for applicants and rejected ventures, with interaction and three-way interaction terms and year and sector fixed effects, complemented by descriptive statistics, archival material from program websites and press, and 13 manager interviews. Robustness includes logit models, a stringently matched sample, alternative performance measures and alternative definitions of women-led."
+    },
+    {
+      "doi": "10.1016/j.respol.2021.104292",
+      "citation_key": "egan2021framework",
+      "title": "A framework for assessing municipal high-growth high-technology entrepreneurship policy",
+      "year": 2021,
+      "journal": "Research Policy",
+      "type": "both",
+      "themes": [
+        "Ecosystem",
+        "Design"
+      ],
+      "method_family": "Mixed methods",
+      "sample_unit": "Ecosystem / region",
+      "methodology": "An inductive conceptual framework defining venture-capital concepts, ecosystem support organisation (ESO) types and eight measures (pipeline, raise rate, cost per raise, VC-quality quantiles, repeat VC, ESO expertise, proxy raise rate). The framework is illustrated through 26 descriptive policy examples from Houston and St. Louis over roughly 20 years."
     },
     {
       "doi": "10.1177/00018392231204839",
@@ -3375,13 +3977,29 @@
       "year": 2023,
       "journal": "Administrative Science Quarterly",
       "type": "accelerator",
-      "theme": "Ecosystem and network",
-      "sub_themes": [
+      "themes": [
+        "Ecosystem",
         "Selection"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": null,
-      "sample_unit": "Ventures"
+      "sample_unit": "Ventures",
+      "methodology": "Regression discontinuity design exploiting a near-deterministic score cutoff in accelerator admissions, with heterogeneity analyses interacting admission with founding-ecosystem characteristics; supporting evidence from mentor referrals in an online appendix."
+    },
+    {
+      "doi": "10.1016/j.respol.2022.104539",
+      "citation_key": "feldman2022evaluating",
+      "title": "Evaluating the tail of the distribution: the economic contributions of frequently awarded government R&D recipients",
+      "year": 2022,
+      "journal": "Research Policy",
+      "type": "incubator",
+      "themes": [
+        "Ecosystem",
+        "Selection",
+        "Resources"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Ventures",
+      "methodology": "Descriptive, firm-level 'forensic' study. SBIR award records for 2000–2014 were matched to public data on patents, publications, procurement, products, spinoffs and PI careers for the ten most frequent awardees, and benchmarked against random samples of ten firms from each quartile of the award distribution."
     },
     {
       "doi": "10.1287/orsc.2022.17147",
@@ -3390,11 +4008,12 @@
       "year": 2026,
       "journal": "Organization Science",
       "type": "accelerator",
-      "theme": "Cognition and knowledge",
-      "sub_themes": [],
+      "themes": [
+        "Cognition"
+      ],
       "method_family": "Qualitative",
-      "method_subfamily": null,
-      "sample_unit": "Ventures"
+      "sample_unit": "Ventures",
+      "methodology": "Inductive, longitudinal multicase study of six ventures traced through an accelerator, using temporal bracketing into four development phases."
     },
     {
       "doi": "10.1177/10422587261462834",
@@ -3403,16 +4022,13 @@
       "year": 2026,
       "journal": "Entrepreneurship Theory and Practice",
       "type": "accelerator",
-      "theme": "Ecosystem and network",
-      "sub_themes": [
-        "Gender and inclusion",
+      "themes": [
         "Selection",
-        "Legitimacy",
-        "Program design"
+        "Ecosystem"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": "Simulation / formal model",
-      "sample_unit": "Ecosystem / region"
+      "sample_unit": "Ecosystem / region",
+      "methodology": "Agent-based model implemented in NetLogo 6.4.0, building on van Rijnsoever's FSN model, in which 500 startups, accelerators and venture capitalists co-evolve over 6 years (420 time steps). A factorial simulation design covers a baseline, five isolated interventions and their combinations (31 scenarios), each run 100 times under two ecosystem development levels (10% and 40% tie-formation probability) and two connection regimes (static vs. funding-result-dependent). Parameters were calibrated and the outputs empirically validated rather than estimated econometrically."
     },
     {
       "doi": "10.5465/amj.2015.0573",
@@ -3421,14 +4037,13 @@
       "year": 2017,
       "journal": "Academy of Management Journal",
       "type": "incubator",
-      "theme": "Ecosystem and network",
-      "sub_themes": [
-        "Cognition and knowledge",
-        "Program design"
+      "themes": [
+        "Ecosystem",
+        "Cognition"
       ],
       "method_family": "Qualitative",
-      "method_subfamily": null,
-      "sample_unit": "Ecosystem / region"
+      "sample_unit": "Ecosystem / region",
+      "methodology": "Interpretive, longitudinal field study of one networking initiative, analysed abductively through open and axial coding to build a grounded process model."
     },
     {
       "doi": "10.1093/rfs/hhx103",
@@ -3437,14 +4052,13 @@
       "year": 2017,
       "journal": "Review of Financial Studies",
       "type": "accelerator",
-      "theme": "Cognition and knowledge",
-      "sub_themes": [
-        "Resource providers",
-        "Program design"
+      "themes": [
+        "Cognition",
+        "Design"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": null,
-      "sample_unit": "Ventures"
+      "sample_unit": "Ventures",
+      "methodology": "Fuzzy regression discontinuity design exploiting the score-based capacity cutoff for admission and a separate pitch-competition cutoff for the entrepreneurship school."
     },
     {
       "doi": "10.1016/j.jfineco.2020.07.012",
@@ -3453,14 +4067,13 @@
       "year": 2020,
       "journal": "Journal of Financial Economics",
       "type": "accelerator",
-      "theme": "Cognition and knowledge",
-      "sub_themes": [
+      "themes": [
         "Selection",
-        "Resource providers"
+        "Cognition"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": null,
-      "sample_unit": "Ventures"
+      "sample_unit": "Ventures",
+      "methodology": "Instrumental variables design exploiting variation in the scoring generosity of randomly assigned judges, combined with matching and marginal-effect estimation along the growth-potential distribution."
     },
     {
       "doi": "10.1002/sej.1281",
@@ -3469,14 +4082,28 @@
       "year": 2018,
       "journal": "Strategic Entrepreneurship Journal",
       "type": "accelerator",
-      "theme": "Ecosystem and network",
-      "sub_themes": [
-        "Cognition and knowledge",
-        "Resource providers"
+      "themes": [
+        "Ecosystem",
+        "Cognition"
       ],
       "method_family": "Qualitative",
-      "method_subfamily": null,
-      "sample_unit": "Ecosystem / region"
+      "sample_unit": "Ecosystem / region",
+      "methodology": "Interpretive, exploratory qualitative study: a single-region, multi-informant case design in Bangalore, analysed inductively in the Gioia tradition (first-order categories to second-order themes to aggregate dimensions) and elaborated into a cross-level process model with propositions."
+    },
+    {
+      "doi": "10.1287/orsc.2022.16693",
+      "citation_key": "gray2024talking",
+      "title": "Talking Past Each Other: Construal Level, Utilitarian Motives, and Entrepreneurial Team Formation",
+      "year": 2024,
+      "journal": "Organization Science",
+      "type": "incubator",
+      "themes": [
+        "Cognition",
+        "Selection"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Founders",
+      "methodology": "Three complementary studies: (1) archival text analysis of Y Combinator Co-Founder Matching profiles with OLS regressions and bootstrapped mediation; (2) a choice-based conjoint online experiment that randomly assigns participants to the lead entrepreneur or potential cofounder role, analysed with a hierarchical Bayesian multinomial logit; and (3) an audio-recorded networking event at a university incubator, with rater-coded conversation content and logistic regressions on dyadic tie formation."
     },
     {
       "doi": "10.1287/orsc.2019.1304",
@@ -3485,14 +4112,13 @@
       "year": 2020,
       "journal": "Organization Science",
       "type": "accelerator",
-      "theme": "Cognition and knowledge",
-      "sub_themes": [
-        "Selection",
-        "Legitimacy"
+      "themes": [
+        "Cognition",
+        "Selection"
       ],
       "method_family": "Mixed methods",
-      "method_subfamily": null,
-      "sample_unit": "Ventures"
+      "sample_unit": "Ventures",
+      "methodology": "Mixed methods: a quasi-experimental almost-accepted design across four accelerator cohorts, an auxiliary dataset of publicly observable ventures, and a nested multiple-case qualitative study of eight accelerators."
     },
     {
       "doi": "10.1002/smj.3484",
@@ -3501,14 +4127,29 @@
       "year": 2023,
       "journal": "Strategic Management Journal",
       "type": "accelerator",
-      "theme": "Ecosystem and network",
-      "sub_themes": [
-        "Legitimacy",
+      "themes": [
+        "Ecosystem",
         "Selection"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": null,
-      "sample_unit": "Ventures"
+      "sample_unit": "Ventures",
+      "methodology": "Two complementary proprietary samples: an almost-accepted quasi-experiment estimated with OLS, IPTW and propensity score matching, and a large round-level dataset with accelerator fixed effects, contingency tests and mediation analysis."
+    },
+    {
+      "doi": "10.1002/smj.3032",
+      "citation_key": "hasan2019prior",
+      "title": "Prior ties and the limits of peer effects on startup team performance",
+      "year": 2019,
+      "journal": "Strategic Management Journal",
+      "type": "both",
+      "themes": [
+        "Cognition",
+        "Ecosystem",
+        "Design"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Founders",
+      "methodology": "A field experiment at a one-week entrepreneurship bootcamp in New Delhi. Participants were randomly assigned to teams, and teams were randomly assigned to workstations in a single open-plan office, creating exogenous variation in physical proximity. Dyad-level interaction models and team-level peer-effect regressions are combined with a permutation test that accounts for overlapping neighbourhoods and spatial dependence."
     },
     {
       "doi": "10.1002/smj.70103",
@@ -3517,13 +4158,117 @@
       "year": 2026,
       "journal": "Strategic Management Journal",
       "type": "accelerator",
-      "theme": "Resource providers",
-      "sub_themes": [
-        "Selection"
+      "themes": [
+        "Cognition"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": null,
-      "sample_unit": "Ventures"
+      "sample_unit": "Ventures",
+      "methodology": "Two complementary quantitative studies using event-history (survival) analysis with entropy balancing: a homogeneous single-accelerator cohort sample and a large general start-up sample."
+    },
+    {
+      "doi": "10.1016/j.respol.2021.104398",
+      "citation_key": "johnson2021framework",
+      "title": "A Framework and Databases for Measuring Entrepreneurial Ecosystems",
+      "year": 2021,
+      "journal": "Research Policy",
+      "type": "accelerator",
+      "themes": [
+        "Ecosystem"
+      ],
+      "method_family": "Review",
+      "sample_unit": "Ecosystem / region",
+      "methodology": "Conceptual and methodological paper with no hypothesis tests: it derives a measurement framework from agglomeration and ecosystem scholarship, assembles 14 public sources into a relational database (APPRISE, built in PostgreSQL 13), illustrates applications with descriptive mapping of young firms, and reports a systematic count of Research Policy articles using restricted versus public data."
+    },
+    {
+      "doi": "10.1287/orsc.2025.20141",
+      "citation_key": "kanze2025gender",
+      "title": "When Do Gender-Diverse Teams Engage More Investors? Evidence of Threshold Alignment Benefits at Techstars",
+      "year": 2025,
+      "journal": "Organization Science",
+      "type": "accelerator",
+      "themes": [
+        "Design",
+        "Selection",
+        "Resources"
+      ],
+      "method_family": "Mixed methods",
+      "sample_unit": "Founders",
+      "methodology": "Observational field study with a quantitative and a qualitative component. Multilevel mixed-effects Poisson regressions with a random intercept for Techstars cohort and robust standard errors clustered by cohort, plus pairwise contrasts of predictive margins; robustness checks with negative binomial models, a one-third and a 25% threshold, an exact distance measure and a mere-presence-of-a-woman measure; mediation and moderated mediation estimated with PROCESS models 4 and 8 (10,000 bootstraps). Complemented by 20 semistructured interviews coded thematically."
+    },
+    {
+      "doi": "10.5465/amj.2020.0548",
+      "citation_key": "karp2022gaining",
+      "title": "Gaining Organizational Adoption: Strategically Pacing the Position of Digital Innovations",
+      "year": 2022,
+      "journal": "Academy of Management Journal",
+      "type": "accelerator",
+      "themes": [
+        "Cognition"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Ventures",
+      "methodology": "An inductive, theory-building field study: two years embedded in a digital health accelerator, with ethnographic observation, interviews and firm documents, coded to compare adoption processes and induce a process model."
+    },
+    {
+      "doi": "10.1177/0018726719867753",
+      "citation_key": "katila2019becoming",
+      "title": "Becoming upbeat: Learning the affecto-rhythmic order of organizational practices",
+      "year": 2019,
+      "journal": "Human Relations",
+      "type": "accelerator",
+      "themes": [
+        "Cognition",
+        "Design"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Programs",
+      "methodology": "An affective ethnography combined with Lefebvrian rhythmanalysis. The second author joined one participating team for four months as a participant observer, and the team analysed field notes, video, photographs, interviews and documents abductively and iteratively, using open coding and then a theory-guided reading through sociomaterial practice theory and affect theory. Findings are presented as extended vignettes of two practices: business idea development and sales pitching."
+    },
+    {
+      "doi": "10.1287/msom.2024.1178",
+      "citation_key": "kettunen2026experience",
+      "title": "Experience and Pivoting in Entrepreneurial Product Development",
+      "year": 2026,
+      "journal": "Manufacturing & Service Operations Management",
+      "type": "both",
+      "themes": [
+        "Cognition",
+        "Design"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Founders",
+      "methodology": "Decision-theoretic two-stage analytical model of product development with a pivot opportunity, solved for closed-form propositions and illustrated numerically; the model is motivated by a survey of 49 students in an entrepreneurial product development course and interviews with six student teams."
+    },
+    {
+      "doi": "10.1177/0001839220986464",
+      "citation_key": "kim2021frame",
+      "title": "Frame Restructuration: The Making of an Alternative Business Incubator amid Detroit's Crisis",
+      "year": 2021,
+      "journal": "Administrative Science Quarterly",
+      "type": "incubator",
+      "themes": [
+        "Cognition",
+        "Design",
+        "Ecosystem"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Programs",
+      "methodology": "A 22-month ethnography (July 2012 to April 2014) of one alternative business incubator, combining participant observation with recurrent interviews and archival material. Analysis proceeded in five phases: thematic coding of the incubator's novel actions, coding of the conventional accelerator approach they were contrasted with, a chronological timeline of 231 critical moments, ethnomethodological micro-analysis of those moments, and construction of a longitudinal process model. A single case, analysed inductively with theory built from structuration, enactment and metaphor literatures."
+    },
+    {
+      "doi": "10.1177/01492063261461512",
+      "citation_key": "kiss2026entrepreneurial",
+      "title": "Entrepreneurial Subjective Ambivalence and Venture Idea Revision",
+      "year": 2026,
+      "journal": "Journal of Management",
+      "type": "incubator",
+      "themes": [
+        "Cognition",
+        "Resources"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Founders",
+      "methodology": "Longitudinal repeated-measures (experience-sampling) field study over 12 weeks, with weekly surveys administered after the Friday mentor meetings and analysed using mixed-effects models with individual random effects, one-week-lagged predictors, week dummies, Baron-Kenny steps and bootstrapped mediation tests."
     },
     {
       "doi": "10.1002/sej.1242",
@@ -3532,15 +4277,28 @@
       "year": 2017,
       "journal": "Strategic Entrepreneurship Journal",
       "type": "incubator",
-      "theme": "Resource providers",
-      "sub_themes": [
-        "Ecosystem and network",
-        "Cognition and knowledge",
-        "Program design"
+      "themes": [
+        "Resources",
+        "Cognition"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": "Quasi-experimental",
-      "sample_unit": "Programs"
+      "sample_unit": "Programs",
+      "methodology": "Quantitative panel design at the patent level, comparing patents applied for before and after the host university opened a campus incubator. OLS with university and year dummies and standard errors clustered by university is complemented by two-stage residual inclusion (2SRI) instrumental-variables estimation, instrumenting incubator presence with the number of incubators already established at peer universities in the same or adjacent states. A separate university-level panel explains log annual licensing income."
+    },
+    {
+      "doi": "10.1007/s10551-022-05161-7",
+      "citation_key": "kreutzer2022discursive",
+      "title": "On the Discursive Construction of Social Entrepreneurship in Pitch Situations: The Intertextual Reproduction of Business and Social Discourse by Presenters and Their Audience",
+      "year": 2022,
+      "journal": "Journal of Business Ethics",
+      "type": "incubator",
+      "themes": [
+        "Cognition",
+        "Selection"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Programs",
+      "methodology": "Qualitative, practice-based study of videotaped live pitches and their question-and-answer sessions at two incubators, analysed with grounded-theory coding in MAXQDA to identify concepts, objects and subject positions in two competing discourses."
     },
     {
       "doi": "10.1177/0001839220970936",
@@ -3549,16 +4307,135 @@
       "year": 2020,
       "journal": "Administrative Science Quarterly",
       "type": "accelerator",
-      "theme": "Ecosystem and network",
-      "sub_themes": [
-        "Emotion",
-        "Program design",
-        "Cohort",
-        "Identity"
+      "themes": [
+        "Ecosystem",
+        "Design"
       ],
       "method_family": "Mixed methods",
-      "method_subfamily": "Mixed methods",
-      "sample_unit": "Founders / teams"
+      "sample_unit": "Founders",
+      "methodology": "An eight-month ethnographic case study of one well-known Silicon Valley accelerator, analysed abductively and temporally bracketed into three phases, then followed by a deductive quantitative phase in a sequential mixed-methods design. Dyadic daily workplace interactions are estimated with Cox conditional gap-time hazard models and perceived resource gain with tobit models; a two-stage residual inclusion (control function) approach instruments participation in bonding rituals, and mediation is tested with Sobel tests."
+    },
+    {
+      "doi": "10.1016/j.respol.2021.104444",
+      "citation_key": "kuebart2021open",
+      "title": "Open creative labs as functional infrastructure for entrepreneurial ecosystems: Using sequence analysis to explore tempo-spatial trajectories of startups in Berlin",
+      "year": 2021,
+      "journal": "Research Policy",
+      "type": "accelerator",
+      "themes": [
+        "Ecosystem",
+        "Resources"
+      ],
+      "method_family": "Mixed methods",
+      "sample_unit": "Programs",
+      "methodology": "A regional case study of the Berlin entrepreneurial ecosystem combining quantitative sequence analysis of startups' registered-location trajectories with qualitative fieldwork used to interpret and explain the resulting patterns."
+    },
+    {
+      "doi": "10.1177/01708406231225041",
+      "citation_key": "kuismin2024dust",
+      "title": "From Dust to Buzz: Reconfiguring space for organization-creation",
+      "year": 2024,
+      "journal": "Organization Studies",
+      "type": "incubator",
+      "themes": [
+        "Design",
+        "Ecosystem",
+        "Cognition"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Programs",
+      "methodology": "Three-year ethnography (early 2014 to late 2016) of the Nordic Start-Up Incubator, analysed through a processual theorisation of organizational space and Deleuze and Guattari's concepts of striation and smoothing and Deleuze's fold; findings are presented as expressive, polyvocal ethnographic vignettes interleaved with interpretive reflections rather than as coded themes."
+    },
+    {
+      "doi": "10.1002/sej.1392",
+      "citation_key": "lamine2021entrepreneurial",
+      "title": "Entrepreneurial space and the freedom for entrepreneurship: Institutional settings, policy, and action in the space industry",
+      "year": 2021,
+      "journal": "Strategic Entrepreneurship Journal",
+      "type": "incubator",
+      "themes": [
+        "Ecosystem",
+        "Design"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Ecosystem / region",
+      "methodology": "Inductive, interpretative qualitative multiple-case study spanning 2007 to 2018, with a ten-year longitudinal anchor case (C1) and 18 further informant cases added iteratively. Analysis used the constant comparative method: first-order categories in informants' language, then axial coding into seven themes, then three aggregate dimensions (entrepreneurial space, entrepreneurial freedom, barriers to enterprise). Trustworthiness was addressed through respondent review of transcripts, a specialist French-English translator, peer debriefing and paired data handling."
+    },
+    {
+      "doi": "10.1002/sej.1373",
+      "citation_key": "leatherbee2020lean",
+      "title": "The lean startup method: Early-stage teams and hypothesis-based probing of business ideas",
+      "year": 2020,
+      "journal": "Strategic Entrepreneurship Journal",
+      "type": "accelerator",
+      "themes": [
+        "Cognition",
+        "Design"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Founders",
+      "methodology": "A longitudinal panel study of teams going through a highly standardised eight-week implementation of the lean startup method in the US National Science Foundation's I-Corps programme. Weekly platform logs of hypotheses, stakeholder interviews and changes to the business-model canvas are analysed with negative binomial generalized estimating equations and lagged dependent variables, with cohort and week fixed effects, Poisson fixed-effects models, an instrumental-variables check and post hoc analysis of 18-month outcomes."
+    },
+    {
+      "doi": "10.1016/j.respol.2021.104464",
+      "citation_key": "lopolito2021role",
+      "title": "The role of proximity in sustainability transitions: A technological niche evolution analysis",
+      "year": 2021,
+      "journal": "Research Policy",
+      "type": "neither",
+      "themes": [
+        "Ecosystem"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Ecosystem / region",
+      "methodology": "Quantitative case study of one national technological niche at two points in time. A dyadic model of link formation is estimated separately for 2007 (development phase) and 2015 (maturity phase) as a linear probability model by OLS and as a probit with marginal effects, with logit estimates for robustness; hypotheses are evaluated through pre-specified validation conditions that compare coefficient significance and size across the two phases."
+    },
+    {
+      "doi": "10.1111/etap.12062",
+      "citation_key": "marlow2015incubation",
+      "title": "Incubation or Induction? Gendered Identity Work in the Context of Technology Business Incubation",
+      "year": 2015,
+      "journal": "Entrepreneurship Theory and Practice",
+      "type": "incubator",
+      "themes": [
+        "Cognition",
+        "Selection",
+        "Design"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Founders",
+      "methodology": "Qualitative multiple-case study with a feminist, interpretive stance. Four case studies were constructed from repeated semi-structured narrative interviews, non-participant observation at incubator events and follow-up discussions, and analysed through constant comparison."
+    },
+    {
+      "doi": "10.1111/joms.12426",
+      "citation_key": "mason2018markets",
+      "title": "Markets under the Microscope: Making Scientific Discoveries Valuable through Choreographed Contestations",
+      "year": 2018,
+      "journal": "Journal of Management Studies",
+      "type": "incubator",
+      "themes": [
+        "Ecosystem",
+        "Cognition"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Programs",
+      "methodology": "Qualitative, longitudinal single-case study using theory elaboration and an abductive design. Fieldwork ran over 34 months, following one scientific discovery for 18 months from its entry into the incubator; analysis moved between data and literature in three stages, drawing on social worlds theory as a theory/method package."
+    },
+    {
+      "doi": "10.1287/mnsc.2020.03494",
+      "citation_key": "mayya2025startup",
+      "title": "Startup Accelerators, Information Asymmetry, and Corporate Venture Capital Investments",
+      "year": 2025,
+      "journal": "Management Science",
+      "type": "accelerator",
+      "themes": [
+        "Ecosystem",
+        "Resources",
+        "Design"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Investors",
+      "methodology": "Difference-in-differences at the CVC-MSA-year level, with accelerator entry into a metropolitan area as the treatment. Staggered adoption is handled with a normalised-time two-way fixed effects estimator and with the Callaway and Sant'Anna (2021) doubly robust estimator and Borusyak et al. (2024) imputation estimator; a triple-difference specification contrasts IT-producing and IT-using CVCs. Treated units are matched one-to-one without replacement to not-yet-treated controls using pretreatment covariates; parallel trends are checked with an event study; accelerator exits are used as a reverse shock; mechanism tests exploit cohort duration, equity-based funding and parent IT intensity."
     },
     {
       "doi": "10.1016/j.jbusvent.2019.105965",
@@ -3567,14 +4444,28 @@
       "year": 2019,
       "journal": "Journal of Business Venturing",
       "type": "accelerator",
-      "theme": "Cognition and knowledge",
-      "sub_themes": [
-        "Emotion",
+      "themes": [
+        "Cognition",
         "Selection"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": null,
-      "sample_unit": "Founders / teams"
+      "sample_unit": "Founders",
+      "methodology": "Multi-source, multi-wave quantitative field study with three measurement points spanning five years, analysed with OLS regression and a Heckman selection correction."
+    },
+    {
+      "doi": "10.1177/01708406211031729",
+      "citation_key": "morlacchi2021performative",
+      "title": "The Performative Power of Frictions and New Possibilities: Studying power, performativity and process with Follett's pragmatism",
+      "year": 2021,
+      "journal": "Organization Studies",
+      "type": "accelerator",
+      "themes": [
+        "Design",
+        "Cognition"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Programs",
+      "methodology": "Conceptual development of performative power from Follett's relational process ontology, combined with an organisational ethnography analysed abductively and presented as three vignettes read through a trans-actional lens."
     },
     {
       "doi": "10.1002/sej.70032",
@@ -3583,16 +4474,335 @@
       "year": 2024,
       "journal": "Strategic Entrepreneurship Journal",
       "type": "incubator",
-      "theme": "Resource providers",
-      "sub_themes": [
-        "Ecosystem and network",
-        "Program design",
-        "Selection",
-        "Legitimacy"
+      "themes": [
+        "Resources",
+        "Design"
       ],
       "method_family": "Review",
-      "method_subfamily": "Meta-analysis",
-      "sample_unit": "Ventures"
+      "sample_unit": "Ventures",
+      "methodology": "Random-effects Hedges-Olkin meta-analysis (HOMA) of bivariate correlations between incubator participation and firm performance, following an evidence-based research paradigm (Hunter & Schmidt, 2004). Heterogeneity was tested with Q and I-squared and decomposed through subgroup z-tests and random-effects meta-analytic regression (MARA) with moderators and controls; results were checked with trim-and-fill, a funnel plot, Egger's and Begg's tests, and a robustness re-estimation on studies that used matching to address selection."
+    },
+    {
+      "doi": "10.1016/j.respol.2021.104274",
+      "citation_key": "nair2021exploring",
+      "title": "Exploring docility: A behavioral approach to interventions in business incubation",
+      "year": 2021,
+      "journal": "Research Policy",
+      "type": "incubator",
+      "themes": [
+        "Cognition",
+        "Design"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Programs",
+      "methodology": "Qualitative grounded theory after Corbin and Strauss, in two stages. Stage one was exploratory fieldwork in five incubators to identify the general elements of incubation and shape the interview design; stage two broadened to a theoretically sampled set of publicly funded Swedish incubators, with constant comparison between data and emerging theory. Findings were retained only when corroborated across informants, both authors coded, and the paper builds a coding structure, a process model and three propositions."
+    },
+    {
+      "doi": "10.5465/amj.2022.1258",
+      "citation_key": "neuberger2024intermediated",
+      "title": "Intermediated Legitimation: How Founders Build New Venture Legitimacy among Make-or-Break Audiences",
+      "year": 2024,
+      "journal": "Academy of Management Journal",
+      "type": "accelerator",
+      "themes": [
+        "Cognition",
+        "Design",
+        "Ecosystem"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Ventures",
+      "methodology": "Six-month inductive, comparative ethnography of three ventures in the 2019–2020 cohort of an Australian accelerator, followed through the program and immediately after exit. Data were coded comparatively and a process model was built, then checked with the founders in follow-up interviews."
+    },
+    {
+      "doi": "10.1016/j.respol.2018.11.004",
+      "citation_key": "ng2018segmentation",
+      "title": "Towards a segmentation of science parks: A typology study on science parks in Europe",
+      "year": 2018,
+      "journal": "Research Policy",
+      "type": "incubator",
+      "themes": [
+        "Design",
+        "Ecosystem",
+        "Resources"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Programs",
+      "methodology": "Inductive, survey-based typology study. A web survey of 25 English questions was sent to the population of 675 European science parks identified from association member lists, prior reports and empirical literature; 82 park managers or representatives responded. A TwoStep cluster analysis in SPSS 23, which handles continuous and categorical variables jointly and searches for the optimal number of clusters, was run on seven selected clustering variables, followed by chi-square and Fisher exact tests on the variables left out of the clustering."
+    },
+    {
+      "doi": "10.1177/10422587251347059",
+      "citation_key": "ofem2025interdependence",
+      "title": "The Interdependence Between Donors and Investors: Liability of Hybridity, Entrepreneurial Ecosystem Affordances, and Venture Financing",
+      "year": 2025,
+      "journal": "Entrepreneurship Theory and Practice",
+      "type": "accelerator",
+      "themes": [
+        "Ecosystem",
+        "Resources"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Ventures",
+      "methodology": "Quantitative: a simultaneous equation model estimated by three-stage least squares with seemingly unrelated regression, combined with a Heckman two-step selection correction generated from first-stage probit models. Subsample (moderator) analyses are supported by robustness checks on the non-US and global samples and by alternative venture-age cutoffs."
+    },
+    {
+      "doi": "10.1177/10422587251347056",
+      "citation_key": "pinelli2025developing",
+      "title": "Developing the Entrepreneurial Paradox Mindset: The Role of Startup Accelerators and Educational Programs",
+      "year": 2025,
+      "journal": "Entrepreneurship Theory and Practice",
+      "type": "accelerator",
+      "themes": [
+        "Cognition",
+        "Design"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Founders",
+      "methodology": "Inductive single-case study of Y Combinator following the Gioia first-order and second-order approach across four phases, combining open coding, aggregation into second-order themes and aggregate dimensions, triangulation with archival articles and memos, and axial coding to build a process model."
+    },
+    {
+      "doi": "10.1177/01708406251326679",
+      "citation_key": "popova2025establishing",
+      "title": "Establishing the Liminal-Liminoid Distinction in Organization Studies: How individuals pursue a liminoid transition in a social venture incubator",
+      "year": 2025,
+      "journal": "Organization Studies",
+      "type": "incubator",
+      "themes": [
+        "Cognition",
+        "Ecosystem"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Founders",
+      "methodology": "An ethnographic study of a single UK social venture incubator over its twelve-month incubation year (fieldwork March 2014 to July 2015). The first author worked inside the programme as an administrator and yoga teacher, keeping a daily field diary and conducting informal conversations alongside 26 semistructured interviews in three rounds and documentary collection. Analysis used chronological memos, abductive coding in NVivo by all four authors, and temporal bracketing with replication and extension logic across cases."
+    },
+    {
+      "doi": "10.1016/j.jbusvent.2019.01.001",
+      "citation_key": "prashantham2019navigating",
+      "title": "Navigating liminality in new venture internationalization",
+      "year": 2019,
+      "journal": "Journal of Business Venturing",
+      "type": "incubator",
+      "themes": [
+        "Cognition",
+        "Resources"
+      ],
+      "method_family": "Review",
+      "sample_unit": "Literature",
+      "methodology": "Conceptual, theory-building paper with no primary data. It integrates liminality theory from social anthropology with the international entrepreneurship literature on cognition, networks and capability learning, and derives five propositions (P1-P5) about entrepreneurs' core self-evaluation, their use of opportunity scaffolding, their reasoned versus reactive responses, and venture survival. Published accounts of specific ventures are used only as illustrations."
+    },
+    {
+      "doi": "10.1057/s41267-025-00780-4",
+      "citation_key": "qin2025oasis",
+      "title": "Oasis in the desert or icing on the cake? The impact of entrepreneurship accelerators across ecosystems",
+      "year": 2025,
+      "journal": "Journal of International Business Studies",
+      "type": "accelerator",
+      "themes": [
+        "Ecosystem",
+        "Resources"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Ecosystem / region",
+      "methodology": "A multi-level framework linking macro institutions, meso-level accelerator programmes and firm growth, tested with propensity score matching (1:1) followed by hierarchical linear mixed-effects models with country-year random effects and an accelerator × institutional-quality interaction."
+    },
+    {
+      "doi": "10.1016/j.respol.2019.103884",
+      "citation_key": "rijnsoever2019meeting",
+      "title": "Meeting, mating, and intermediating: How incubators can overcome weak network problems in entrepreneurial ecosystems",
+      "year": 2019,
+      "journal": "Research Policy",
+      "type": "incubator",
+      "themes": [
+        "Ecosystem",
+        "Design",
+        "Resources"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Ecosystem / region",
+      "methodology": "Agent-based model (NetLogo) of 100 heterogeneous startups iterated over 2,000 weekly time steps (about 40 years), calibrated and validated against empirical data, and run 1,000 times for each support mechanism under four starting conditions of the startup network."
+    },
+    {
+      "doi": "10.1287/orsc.2022.16730",
+      "citation_key": "santamaria2025resource",
+      "title": "On Resource Complementarity Among Startups, Accelerators, and Financial Investors: A Large-Scale Analysis of Sorting and Value Creation",
+      "year": 2025,
+      "journal": "Organization Science",
+      "type": "accelerator",
+      "themes": [
+        "Resources",
+        "Selection"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Ventures",
+      "methodology": "A two-stage empirical design. First, a two-sided matching model estimated with Fox's maximum score estimator on all observed and counterfactual startup-investor pairs, using the pairwise-stability inequalities to recover the joint value function and the attributes driving match formation. Second, a propensity-score-matched comparison of accelerated and primarily financially funded startups, with OLS regressions of log incremental funding and of top-percentile funding indicators, plus robustness checks on sample selection, control group, accelerator classification and performance measures."
+    },
+    {
+      "doi": "10.1016/j.jbusvent.2018.06.004",
+      "citation_key": "shankar2018accelerating",
+      "title": "Accelerating strategic fit or venture emergence: Different paths adopted by corporate accelerators",
+      "year": 2018,
+      "journal": "Journal of Business Venturing",
+      "type": "accelerator",
+      "themes": [
+        "Design",
+        "Selection",
+        "Ecosystem"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Programs",
+      "methodology": "An inductive, multiple-case grounded theory study of four corporate accelerators in India, following the Gioia et al. coding approach over an 11-month data collection period to build a two-pathway process model."
+    },
+    {
+      "doi": "10.1287/orsc.2023.17482",
+      "citation_key": "sharapov2025selection",
+      "title": "Selection Regimes and Selection Errors",
+      "year": 2025,
+      "journal": "Organization Science",
+      "type": "accelerator",
+      "themes": [
+        "Selection",
+        "Design",
+        "Cognition"
+      ],
+      "method_family": "Mixed methods",
+      "sample_unit": "Programs",
+      "methodology": "Longitudinal single-case mixed-methods design using a full-cycle research approach in which qualitative and quantitative work informed each other. Grounded-theory fieldwork over 10 waves (December 2012 to June 2015) is combined with logit analysis of every submission the accelerator received, treating the three selection regimes as dummies interacted with a funded dummy, and with post hoc tests of four alternative explanations and a case-by-case classification of false positives."
+    },
+    {
+      "doi": "10.1016/j.jbusvent.2023.106300",
+      "citation_key": "shymko2023community",
+      "title": "From community rootedness to individuated entrepreneuring: The development of entrepreneurial motivation through a temporary community of practice",
+      "year": 2023,
+      "journal": "Journal of Business Venturing",
+      "type": "incubator",
+      "themes": [
+        "Cognition",
+        "Ecosystem"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Founders",
+      "methodology": "Interpretive narrative inquiry. Narrative interviews were collected from incubator participants and analysed with Gioia-style inductive thematic analysis in Dedoose, with the narratives temporally bracketed into phases before, during and after the incubator experience."
+    },
+    {
+      "doi": "10.1111/joms.12692",
+      "citation_key": "siegel2021impact",
+      "title": "The Impact of Quarantines, Lockdowns, and 'Reopenings' on the Commercialization of Science: Micro and Macro Issues",
+      "year": 2021,
+      "journal": "Journal of Management Studies",
+      "type": "both",
+      "themes": [
+        "Ecosystem",
+        "Cognition"
+      ],
+      "method_family": "Review",
+      "sample_unit": "Literature",
+      "methodology": "Conceptual commentary and research agenda; no primary data or systematic review, but a structured argument across production, dissemination and commercialisation, networks and partnerships, performance measurement and the scientific workplace."
+    },
+    {
+      "doi": "10.1016/j.jbusvent.2021.106144",
+      "citation_key": "smith2021beacon",
+      "title": "When the beacon goes dark: Legitimacy repair work by subsequent actors in an emerging market category",
+      "year": 2021,
+      "journal": "Journal of Business Venturing",
+      "type": "accelerator",
+      "themes": [
+        "Ecosystem",
+        "Cognition"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Programs",
+      "methodology": "An inductive, qualitative case study of the emerging social venture accelerator category in the Midwestern United States, traced over nine years through three organisations (the beacon Alpha-1, its revamped iteration Alpha-2, and the later entrant Beta), with analysis concentrated on the four years after the beacon's underperformance. Data were coded following Gioia-style procedures from first-order concepts to second-order themes to aggregate dimensions, producing a process model of legitimacy repair work."
+    },
+    {
+      "doi": "10.1002/sej.70042",
+      "citation_key": "stebro2026decomposing",
+      "title": "Decomposing venture evaluation: Learning about belief formation",
+      "year": 2026,
+      "journal": "Strategic Entrepreneurship Journal",
+      "type": "both",
+      "themes": [
+        "Selection",
+        "Cognition"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Ventures",
+      "methodology": "Observational study of first-stage screening decisions analysed with linear probability models and a Frisch-Waugh-Lovell decomposition of the recommendation into criteria-aligned and criteria-orthogonal components; predictive performance is assessed out of sample with leave-one-venture-out cross-validation, LASSO selection of application attributes, seemingly unrelated regressions and an ORIV correction for measurement error."
+    },
+    {
+      "doi": "10.1002/sej.1376",
+      "citation_key": "stevenson2020policy",
+      "title": "Do policy makers take grants for granted? The efficacy of public sponsorship for innovative entrepreneurship",
+      "year": 2020,
+      "journal": "Strategic Entrepreneurship Journal",
+      "type": "incubator",
+      "themes": [
+        "Resources",
+        "Ecosystem"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Ventures",
+      "methodology": "Longitudinal multilevel discontinuous growth modeling of quarterly venture-level data over a four-year period, exploiting the discrete event of first grant receipt to separate shifts in level from shifts in growth rate."
+    },
+    {
+      "doi": "10.1177/1042258720929891",
+      "citation_key": "sydow2020entrepreneurial",
+      "title": "Entrepreneurial Workaround Practices in Severe Institutional Voids: Evidence From Kenya",
+      "year": 2020,
+      "journal": "Entrepreneurship Theory and Practice",
+      "type": "incubator",
+      "themes": [
+        "Ecosystem",
+        "Cognition"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Founders",
+      "methodology": "Qualitative, inductive field study run as an in-depth multiple-case design and analysed with the Gioia et al. (2013) approach (decision-event analysis, open coding, axial coding, aggregate dimensions blended with Langley's grounded-theory strategy), building a grounded model of three workaround practices."
+    },
+    {
+      "doi": "10.1016/j.jbusvent.2024.106405",
+      "citation_key": "taggar2024peer",
+      "title": "Peer effects on passion levels, passion trajectories, and outcomes for individuals and teams",
+      "year": 2024,
+      "journal": "Journal of Business Venturing",
+      "type": "accelerator",
+      "themes": [
+        "Cognition",
+        "Design"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Founders",
+      "methodology": "Longitudinal multi-wave field study testing five hypotheses with multilevel growth modeling and linear growth modeling, run separately for passion for inventing, founding and developing, at both individual and team levels."
+    },
+    {
+      "doi": "10.5465/amj.2015.0264",
+      "citation_key": "tracey2018fish",
+      "title": "Fish out of Water: Translation, Legitimation, and New Venture Creation",
+      "year": 2018,
+      "journal": "Academy of Management Journal",
+      "type": "incubator",
+      "themes": [
+        "Ecosystem",
+        "Cognition",
+        "Design"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Programs",
+      "methodology": "An inductive, qualitative single-case study of H-Farm over 2005–2017, using grounded-theory building in six analytical stages and treating the three identified critical junctures as embedded units of analysis."
+    },
+    {
+      "doi": "10.1007/s10551-022-05194-y",
+      "citation_key": "williams2022sdg",
+      "title": "SDG Platforms as Strategic Innovation Through Partnerships",
+      "year": 2022,
+      "journal": "Journal of Business Ethics",
+      "type": "accelerator",
+      "themes": [
+        "Ecosystem",
+        "Design",
+        "Resources"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Programs",
+      "methodology": "Exploratory qualitative study grounded in a critical realist ontology. Semi-structured interviews were conducted first in Denmark and then in Switzerland as a comparison of institutional environments; when the interviews revealed collaborative innovation platforms as a distinctive form, the authors added a focused round of interviews with four Danish SDG platforms and collected their public documents. Coding followed the Gioia approach, moving from informant-based first-order codes to fieldworker-derived second-order themes and aggregate dimensions."
     },
     {
       "doi": "10.1177/10422587211024510",
@@ -3601,16 +4811,73 @@
       "year": 2021,
       "journal": "Entrepreneurship Theory and Practice",
       "type": "both",
-      "theme": "Resource providers",
-      "sub_themes": [
-        "Ecosystem and network",
-        "Program design",
-        "Selection",
-        "Legitimacy"
+      "themes": [
+        "Resources",
+        "Design"
       ],
       "method_family": "Quantitative",
-      "method_subfamily": "Observational",
-      "sample_unit": "Ventures"
+      "sample_unit": "Ventures",
+      "methodology": "Observational event history (survival) analysis of U.S. nanotechnology firms, with Weibull hazard models estimated by maximum likelihood and robust standard errors clustered by firm in STATA. Identification rests on restricting the sample to firms plausibly at risk (same technology, located within 60 miles of a programme, in industries with average or above participation) and on controls for founder characteristics, patents and macro conditions; no matching, instrument or natural experiment is used."
+    },
+    {
+      "doi": "10.1002/smj.3490",
+      "citation_key": "wright2023judging",
+      "title": "Judging foreign startups",
+      "year": 2023,
+      "journal": "Strategic Management Journal",
+      "type": "accelerator",
+      "themes": [
+        "Selection",
+        "Cognition"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Ventures",
+      "methodology": "Quantitative analysis of a global accelerator's first screening round, exploiting random assignment of judges to startups in 2017-2018; linear models with judge-by-year and progressively finer startup fixed effects, plus a judge-level debiasing simulation."
+    },
+    {
+      "doi": "10.1016/j.jbusvent.2019.03.001",
+      "citation_key": "yang2019signals",
+      "title": "What signals matter for social startups? It depends: The influence of gender role congruity on social impact accelerator selection decisions",
+      "year": 2019,
+      "journal": "Journal of Business Venturing",
+      "type": "accelerator",
+      "themes": [
+        "Selection",
+        "Cognition"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Ventures",
+      "methodology": "Quantitative, cross-sectional observational study of accelerator admission decisions. Data are modelled with a mixed-effects probit (generalised linear mixed model) in Stata 15, with average marginal effects and a contrast analysis used to interpret the non-linear coefficients and the interaction terms."
+    },
+    {
+      "doi": "10.1016/j.jbusvent.2018.09.002",
+      "citation_key": "younger2018exemplar",
+      "title": "The exemplar enigma: New venture image formation in an emergent organizational category",
+      "year": 2018,
+      "journal": "Journal of Business Venturing",
+      "type": "accelerator",
+      "themes": [
+        "Cognition",
+        "Design"
+      ],
+      "method_family": "Qualitative",
+      "sample_unit": "Programs",
+      "methodology": "Qualitative, inductive multiple-case study combining the Gioia et al. (2013) approach with Langley's (1999) grounded-theory strategy: open coding, constant comparison, axial coding and theoretical coding, cycling repeatedly between data and literature to elaborate theory."
+    },
+    {
+      "doi": "10.1287/mnsc.2018.3256",
+      "citation_key": "yu2019accelerators",
+      "title": "How Do Accelerators Impact the Performance of High-Technology Ventures?",
+      "year": 2019,
+      "journal": "Management Science",
+      "type": "accelerator",
+      "themes": [
+        "Cognition",
+        "Resources"
+      ],
+      "method_family": "Quantitative",
+      "sample_unit": "Ventures",
+      "methodology": "A formal model of accelerator participation (self-selection on quality signals plus a feedback effect) generating three predictions, tested on a hand-matched sample of accelerator and non-accelerator companies, with a separate sample of accepted versus final-round-rejected applicants. Interviews and a founder survey motivate the model."
     }
   ]
 }

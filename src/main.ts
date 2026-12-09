@@ -278,12 +278,7 @@ app.innerHTML = `
             <span class="download-desc">Structured extraction for all ${site.extractions.length} papers: themes, method, sample and the coded content fields.</span>
           </a>
         </li>
-        <li>
-          <a href="${asset("/downloads/lit-review-matrix.xlsx")}">
-            <span class="download-name">lit-review-matrix.xlsx</span>
-            <span class="download-desc">The notes matrix, rebuilt from the Zotero notes (separate from the 96 extractions).</span>
-          </a>
-        </li>
+
         <li>
           <a href="${asset("/downloads/papers-without-pdf.xlsx")}">
             <span class="download-name">papers-without-pdf.xlsx</span>
